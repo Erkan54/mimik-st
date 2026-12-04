@@ -1,0 +1,14 @@
+{
+  "source_snapshot_runtime_verified": true,
+  "validation_comparison_samples": 12,
+  "package_vs_original_maximum_probability_difference": 0.0,
+  "single_vs_cached_minibatch_maximum_probability_difference": 0.0009715557098388672,
+  "batch64_vs_cached_maximum_probability_difference": 0.00025126304403810806,
+  "batch_size_effect_observed": true,
+  "cached_top1_agreement": 12,
+  "model": "Yerel CNN %75 + EmotiEffLib B2 %25",
+  "provider": "CUDAExecutionProvider",
+  "baseline_loaded": "extra_trees",
+  "camera_accuracy_validated": false,
+  "test_set_reused_for_model_selection": false
+}

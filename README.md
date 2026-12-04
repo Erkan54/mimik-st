@@ -43,6 +43,8 @@ Py-Feat ve veri inceleme araçları için isteğe bağlı `GitHub_Araclarini_Kur
 
 ## Doğrulama
 
+Yerel ve bağımsız kaynak klasöründe **86 test çalıştırıldı: 85 geçti, TensorFlow ortamı isteyen 1 test atlandı**. Ayrı runtime ZIP'i sekiz dosyanın SHA-256 değerleriyle doğrulandı. Paket ve özgün çalışma klasörü aynı 12 doğrulama görselinde aynı olasılıkları üretti. [Paket çalışma raporu](reports/restore_mix_2026_12_04/source_runtime_smoke.json) tekli/toplu hesaplama farkını da kaydeder; bu kontrol yeni bir doğruluk veya canlı kamera testi değildir.
+
 ```powershell
 .venv-pixels\Scripts\python.exe -m unittest discover -s tests -v
 ```
