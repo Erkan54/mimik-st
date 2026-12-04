@@ -11,5 +11,5 @@
   "fine_profiles_expert_validated": false,
   "source_contains_face_photos": false,
   "source_contains_binary_weights": false,
-  "runtime_distribution": "separate local runtime package"
+  "runtime_distribution": "separate runtime package; local copy and unpublished draft release"
 }

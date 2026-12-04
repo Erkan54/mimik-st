@@ -26,7 +26,7 @@ Seçim doğrulama verisiyle yapıldı. Bunlar **fotoğraf testi sonuçlarıdır*
 
 ## Çalıştırma — Windows, Python 3.10 x64
 
-Bu kaynak depo fotoğraf arşivlerini, kişisel ayarları, sanal ortamları veya model ikililerini içermez. Hazır ağırlıklar ayrı bir **yerel runtime ZIP'inde** tutulur. Aşağıdaki adım için kendi izinli model paketine erişimin gerekir; yalnızca bu depoyu klonlamak kamera modelini çalıştırmaya yetmez. Kaynak/model/veri hakları ayrı değerlendirilmelidir.
+Bu kaynak depo fotoğraf arşivlerini, kişisel ayarları, sanal ortamları veya model ikililerini içermez. Hazır ağırlıklar ayrı bir **runtime ZIP'inde** tutulur. Depoya yazma yetkisi bulunanlar paketi [Releases bölümündeki](https://github.com/Erkan54/mimik-st/releases) **v0.1.0-beta.1 taslağından** indirebilir. Model paketi herkese açık yayımlanmadı. Aşağıdaki adım için bu pakete veya kendi izinli yerel model paketine erişimin gerekir; yalnızca bu depoyu klonlamak kamera modelini çalıştırmaya yetmez. Kaynak/model/veri hakları ayrı değerlendirilmelidir.
 
 1. `Mimik_Studio_Kur.cmd` ile kamera ortamını kur.
 2. Yerel `Mimik_Studio_Runtime_v0.1.0-beta.1.zip` paketinden doğrulanmış ağırlıkları aktar:
