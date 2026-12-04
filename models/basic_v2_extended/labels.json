@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "labels": {
+    "neutral": 0,
+    "smile": 1,
+    "sad_face": 2,
+    "crying_face": 3,
+    "anger": 4,
+    "fear": 5,
+    "disgust": 6,
+    "surprise": 7
+  }
+}

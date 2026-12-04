@@ -1,0 +1,27 @@
+{
+  "schema_version": 3,
+  "labels": [
+    "neutral",
+    "smile",
+    "sad_face",
+    "crying_face",
+    "anger",
+    "fear",
+    "disgust",
+    "surprise"
+  ],
+  "input_shape": [
+    1,
+    128,
+    128
+  ],
+  "dtype": "uint8",
+  "model_path": "models/pixel_v3/expression_pixels.ts",
+  "model_sha256": "e53b031f16d5882dcd6176a636486b93fffab834a7170ac2dcf9b6a52f255f6c",
+  "selection_sha256": "45346c26f1b3f46acbf423993419aa1dd363d19ac0c7ed5d078ff49b39136171",
+  "class_count": 8,
+  "preprocessing_embedded": true,
+  "validation_score": 0.6604590138349389,
+  "common_validation_macro_f1": 0.6474083612568233,
+  "model_label": "Görüntü modeli · CNN"
+}

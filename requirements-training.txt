@@ -1,0 +1,6 @@
+# Keep this environment separate from MediaPipe's Protobuf 4 dependency.
+tensorflow==2.21.0
+numpy==1.26.4
+scikit-learn==1.7.1
+matplotlib==3.10.9
+Pillow==11.3.0

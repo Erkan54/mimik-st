@@ -1,0 +1,461 @@
+{
+  "checked_at_utc": "2026-11-30T07:52:17.333245+00:00",
+  "repositories": [
+    {
+      "repository": "justinshenk/fer",
+      "url": "https://github.com/justinshenk/fer",
+      "stars": 430,
+      "forks": 91,
+      "archived": false,
+      "pushed_at": "2026-06-15T08:17:24Z",
+      "default_branch": "master",
+      "commit": "83a3627a314ef23be501a02c0356cc1d47d44b70",
+      "code_license": "MIT",
+      "description": "Facial Expression Recognition with a deep neural network as a PyPI package",
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/justinshenk/fer/83a3627a314ef23be501a02c0356cc1d47d44b70/README.md",
+          "sha256": "01604345a12dce6e24699e527e86bd9383b5889b50d3a2e8fadde671fb9a89c1",
+          "bytes": 4791
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/justinshenk/fer/83a3627a314ef23be501a02c0356cc1d47d44b70/LICENSE",
+          "sha256": "7215a449ed1a00d81de43a1c4ecb1081acee19edf72b92fcbc68e975bc9cc33f",
+          "bytes": 1068
+        },
+        "requirements.txt": {
+          "url": "https://raw.githubusercontent.com/justinshenk/fer/83a3627a314ef23be501a02c0356cc1d47d44b70/requirements.txt",
+          "sha256": "e3952588bca645eb27bcf2ad04b266a0ac86f03d495f21db89b8b8a7e587e22a",
+          "bytes": 177
+        },
+        "pyproject.toml": {
+          "url": "https://raw.githubusercontent.com/justinshenk/fer/83a3627a314ef23be501a02c0356cc1d47d44b70/pyproject.toml",
+          "sha256": "76c862eb2bef874e2dbcc6c0350c1ea224a19c52a015e81189c6ccd0eb5b70fc",
+          "bytes": 2626
+        },
+        "setup.py": {
+          "url": "https://raw.githubusercontent.com/justinshenk/fer/83a3627a314ef23be501a02c0356cc1d47d44b70/setup.py",
+          "sha256": "8141f0b7f29d0cd1a14a10e7402484861c39d2666da2b648dfb112281a4bbbfa",
+          "bytes": 2991
+        }
+      },
+      "weight_license_is_separate": true
+    },
+    {
+      "repository": "serengil/deepface",
+      "url": "https://github.com/serengil/deepface",
+      "stars": 23750,
+      "forks": 3220,
+      "archived": false,
+      "pushed_at": "2026-11-20T13:28:27Z",
+      "default_branch": "master",
+      "commit": "8cec026045be164e14b510c55c1264e743dc4999",
+      "code_license": "MIT",
+      "description": "A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Python",
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/serengil/deepface/8cec026045be164e14b510c55c1264e743dc4999/README.md",
+          "sha256": "5f31e866f9361a470d165b5c104ed80f788af9c7e86d5decf506130c6c6a7251",
+          "bytes": 28124
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/serengil/deepface/8cec026045be164e14b510c55c1264e743dc4999/LICENSE",
+          "sha256": "7359d8df037688e9f4373aedd9dd297a467703072a3c9b001b169ec8ce395477",
+          "bytes": 1077
+        },
+        "setup.py": {
+          "url": "https://raw.githubusercontent.com/serengil/deepface/8cec026045be164e14b510c55c1264e743dc4999/setup.py",
+          "sha256": "760a471ed9e868dcb679e2061cb0ed417872cfc16b9940735a8b4435bbf5d637",
+          "bytes": 3151
+        },
+        "deepface/commons/package_utils.py": {
+          "url": "https://raw.githubusercontent.com/serengil/deepface/8cec026045be164e14b510c55c1264e743dc4999/deepface/commons/package_utils.py",
+          "sha256": "2c2c841ba50107abfe2b20aa731e59d5ee95e0e4780b680ac50d99f318d13960",
+          "bytes": 4154
+        }
+      },
+      "weight_license_is_separate": true
+    },
+    {
+      "repository": "cosanlab/py-feat",
+      "url": "https://github.com/cosanlab/py-feat",
+      "stars": 403,
+      "forks": 98,
+      "archived": false,
+      "pushed_at": "2026-11-12T19:28:36Z",
+      "default_branch": "main",
+      "commit": "4ebb4ecade769d02e962d18c5e6704f01045d931",
+      "code_license": "NOASSERTION",
+      "description": "Facial Expression Analysis Toolbox ",
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/cosanlab/py-feat/4ebb4ecade769d02e962d18c5e6704f01045d931/README.md",
+          "sha256": "fc326be7086f6e28596bc0de34e87a5ecd6774177a029cef53617ab54165de7b",
+          "bytes": 4018
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/cosanlab/py-feat/4ebb4ecade769d02e962d18c5e6704f01045d931/LICENSE",
+          "sha256": "4d093ef08d072547eeddc59898dcdc97273e3054d5c5ae5c2afc273176584427",
+          "bytes": 3731
+        },
+        "requirements.txt": {
+          "url": "https://raw.githubusercontent.com/cosanlab/py-feat/4ebb4ecade769d02e962d18c5e6704f01045d931/requirements.txt",
+          "sha256": "d3b02064121d883af8bf51e35e7e9f258eec663b2b89bbe9347967288e05ed8d",
+          "bytes": 284
+        },
+        "setup.py": {
+          "url": "https://raw.githubusercontent.com/cosanlab/py-feat/4ebb4ecade769d02e962d18c5e6704f01045d931/setup.py",
+          "sha256": "b95c7efe3d0b4543f7e7ebf05699fe2310e35b37bf1adc416f209bfb39395651",
+          "bytes": 1350
+        },
+        "LICENSES/PYFEAT-V1.md": {
+          "url": "https://raw.githubusercontent.com/cosanlab/py-feat/4ebb4ecade769d02e962d18c5e6704f01045d931/LICENSES/PYFEAT-V1.md",
+          "sha256": "f88bfdfac9de6018943cd9603ad8616fc8066e3c41605c66903a320523c9d1e3",
+          "bytes": 5691
+        },
+        "LICENSES/PYFEAT-V2.md": {
+          "url": "https://raw.githubusercontent.com/cosanlab/py-feat/4ebb4ecade769d02e962d18c5e6704f01045d931/LICENSES/PYFEAT-V2.md",
+          "sha256": "1eb2d9c03a3f23b5ad98098018d538a5eb0c23ca8ccf1190b1853bdbdca8406b",
+          "bytes": 6438
+        },
+        "LICENSES/DATASETS.md": {
+          "url": "https://raw.githubusercontent.com/cosanlab/py-feat/4ebb4ecade769d02e962d18c5e6704f01045d931/LICENSES/DATASETS.md",
+          "sha256": "5b5a335ed832dffe5265cfb540235a26c979cc2536b09fd4c3080405d5b9c264",
+          "bytes": 13231
+        }
+      },
+      "weight_license_is_separate": true
+    },
+    {
+      "repository": "sb-ai-lab/EmotiEffLib",
+      "url": "https://github.com/sb-ai-lab/EmotiEffLib",
+      "stars": 1080,
+      "forks": 155,
+      "archived": false,
+      "pushed_at": "2026-11-26T13:36:30Z",
+      "default_branch": "main",
+      "commit": "8de2d590c5d6174cd6c381848db64da54daff46f",
+      "code_license": "Apache-2.0",
+      "description": "Efficient face emotion recognition in photos and videos",
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/sb-ai-lab/EmotiEffLib/8de2d590c5d6174cd6c381848db64da54daff46f/README.md",
+          "sha256": "5c3c67a4157b6ddd6eebed33b07e4118f71485804626b7b61aa4facf022d9260",
+          "bytes": 12342
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/sb-ai-lab/EmotiEffLib/8de2d590c5d6174cd6c381848db64da54daff46f/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        },
+        "requirements.txt": {
+          "url": "https://raw.githubusercontent.com/sb-ai-lab/EmotiEffLib/8de2d590c5d6174cd6c381848db64da54daff46f/requirements.txt",
+          "sha256": "ad98a0e0e7e1684f8fbca54dd5e0b0440b2de95b7f5ca0f3ba505704ec1aeb06",
+          "bytes": 44
+        },
+        "pyproject.toml": {
+          "url": "https://raw.githubusercontent.com/sb-ai-lab/EmotiEffLib/8de2d590c5d6174cd6c381848db64da54daff46f/pyproject.toml",
+          "sha256": "5bc14e459de4b228073ec19ba14f248f11f42e4327aec190794ac919afef8133",
+          "bytes": 1887
+        },
+        "emotiefflib/README.md": {
+          "url": "https://raw.githubusercontent.com/sb-ai-lab/EmotiEffLib/8de2d590c5d6174cd6c381848db64da54daff46f/emotiefflib/README.md",
+          "sha256": "a93f791b4bf9c81fb9c63212b4609712ae481855c854a1c59e4dfe02098051cf",
+          "bytes": 2041
+        }
+      },
+      "weight_license_is_separate": true
+    },
+    {
+      "repository": "TadasBaltrusaitis/OpenFace",
+      "url": "https://github.com/TadasBaltrusaitis/OpenFace",
+      "stars": 7809,
+      "forks": 1910,
+      "archived": false,
+      "pushed_at": "2024-06-01T00:44:07Z",
+      "default_branch": "master",
+      "commit": "3d4b5cf8d96138be42bed229447f36cbb09a5a29",
+      "code_license": "NOASSERTION",
+      "description": "OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation.",
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/TadasBaltrusaitis/OpenFace/3d4b5cf8d96138be42bed229447f36cbb09a5a29/README.md",
+          "sha256": "8893e8dc0598c0f5ca1124b716121f7aecfbccc52d0afa736520186ed664081c",
+          "bytes": 5634
+        }
+      },
+      "weight_license_is_separate": true
+    },
+    {
+      "repository": "Talented-Q/POSTER_V2",
+      "url": "https://github.com/Talented-Q/POSTER_V2",
+      "stars": 179,
+      "forks": 36,
+      "archived": false,
+      "pushed_at": "2023-09-18T14:31:55Z",
+      "default_branch": "main",
+      "commit": "18de5591c3fa0b7b22bb9fe2d61e7f813e6e3b08",
+      "code_license": "MIT",
+      "description": null,
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/Talented-Q/POSTER_V2/18de5591c3fa0b7b22bb9fe2d61e7f813e6e3b08/README.md",
+          "sha256": "cc881a4cd4bd72ac53c339c45ff15151fbf5b4f1f31cb333d290da125b214388",
+          "bytes": 7502
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/Talented-Q/POSTER_V2/18de5591c3fa0b7b22bb9fe2d61e7f813e6e3b08/LICENSE",
+          "sha256": "dccc0151cc15c54ac77b73aa6adf7db37cb6756ea5617aa1332f99910f6253c6",
+          "bytes": 1067
+        },
+        "requirements.txt": {
+          "url": "https://raw.githubusercontent.com/Talented-Q/POSTER_V2/18de5591c3fa0b7b22bb9fe2d61e7f813e6e3b08/requirements.txt",
+          "sha256": "ce6b288cb34f1e5ae74c72414be176d06a5547ba2fe35467e1916c2f3e142e1f",
+          "bytes": 1555
+        }
+      },
+      "weight_license_is_separate": true
+    },
+    {
+      "repository": "taotaonice/FER",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "repository": "zczcwh/POSTER",
+      "url": "https://github.com/zczcwh/POSTER",
+      "stars": 80,
+      "forks": 14,
+      "archived": false,
+      "pushed_at": "2023-08-09T19:58:00Z",
+      "default_branch": "main",
+      "commit": "ba2e3e9868fc8a4023e947ab0d2875269d55b5e0",
+      "code_license": "Apache-2.0",
+      "description": "code for:  POSTER: A Pyramid Cross-Fusion Transformer Network for Facial Expression Recognition",
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/zczcwh/POSTER/ba2e3e9868fc8a4023e947ab0d2875269d55b5e0/README.md",
+          "sha256": "dfbb57fdcedf89b5adfc65fb8ba76ece40f0edfb03644ae1534c002c4958c76a",
+          "bytes": 2332
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/zczcwh/POSTER/ba2e3e9868fc8a4023e947ab0d2875269d55b5e0/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        },
+        "requirements.txt": {
+          "url": "https://raw.githubusercontent.com/zczcwh/POSTER/ba2e3e9868fc8a4023e947ab0d2875269d55b5e0/requirements.txt",
+          "sha256": "10cc6ab4ccd231744e5691600a91d819a65c6e4ce453c4a76a62f78466c0abc0",
+          "bytes": 3032
+        }
+      },
+      "weight_license_is_separate": true
+    },
+    {
+      "repository": "microsoft/FERPlus",
+      "url": "https://github.com/microsoft/FERPlus",
+      "stars": 664,
+      "forks": 171,
+      "archived": true,
+      "pushed_at": "2023-06-12T20:52:53Z",
+      "default_branch": "master",
+      "commit": "ae2128abf776409c93e50cf7c9d87180673314e6",
+      "code_license": "NOASSERTION",
+      "description": "This is the FER+ new label annotations for the Emotion FER dataset.",
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/microsoft/FERPlus/ae2128abf776409c93e50cf7c9d87180673314e6/README.md",
+          "sha256": "5d2f556f999d99e2a72d3e239a6e681922450b9db5cab40cd3655e9d615f8c99",
+          "bytes": 4356
+        },
+        "LICENSE.md": {
+          "url": "https://raw.githubusercontent.com/microsoft/FERPlus/ae2128abf776409c93e50cf7c9d87180673314e6/LICENSE.md",
+          "sha256": "e9d873074f826f2b356b4141cf9c8423b36e257336787600fe4bbe5f5cc2e9fa",
+          "bytes": 1102
+        },
+        "fer2013new.csv": {
+          "url": "https://raw.githubusercontent.com/microsoft/FERPlus/ae2128abf776409c93e50cf7c9d87180673314e6/fer2013new.csv",
+          "sha256": "9206e20d62f56475939f516847d61753e4860caeac9718b560129541b776fc2c",
+          "bytes": 1602762
+        }
+      },
+      "weight_license_is_separate": true
+    },
+    {
+      "repository": "cleanlab/cleanlab",
+      "url": "https://github.com/cleanlab/cleanlab",
+      "stars": 11763,
+      "forks": 945,
+      "archived": false,
+      "pushed_at": "2026-01-13T17:39:04Z",
+      "default_branch": "master",
+      "commit": "750625747de1b26d8530954f51f0530bd0b51d3c",
+      "code_license": "Apache-2.0",
+      "description": "Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels.",
+      "source_files": {
+        "README.md": {
+          "url": "https://raw.githubusercontent.com/cleanlab/cleanlab/750625747de1b26d8530954f51f0530bd0b51d3c/README.md",
+          "sha256": "0f36173459bc0f106ef939203827925fd59a01650534caa0cc8477042982e8ee",
+          "bytes": 15189
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/cleanlab/cleanlab/750625747de1b26d8530954f51f0530bd0b51d3c/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        },
+        "pyproject.toml": {
+          "url": "https://raw.githubusercontent.com/cleanlab/cleanlab/750625747de1b26d8530954f51f0530bd0b51d3c/pyproject.toml",
+          "sha256": "1ff7767dd1af56837467c56078eac5377d030b845d7e48232d47aeadffd7294f",
+          "bytes": 2819
+        },
+        "setup.py": {
+          "url": "https://raw.githubusercontent.com/cleanlab/cleanlab/750625747de1b26d8530954f51f0530bd0b51d3c/setup.py",
+          "sha256": "62aab42c5ec841307b029c901c67aaff5f174e0186edc4b50440488634778983",
+          "bytes": 1154
+        }
+      },
+      "weight_license_is_separate": true
+    }
+  ],
+  "pypi": {
+    "emotiefflib": {
+      "version": "1.1.1",
+      "requires_python": null,
+      "requires_dist": [
+        "numpy",
+        "onnx",
+        "onnxruntime",
+        "opencv-python",
+        "pillow",
+        "timm==0.9.*; extra == \"torch\"",
+        "torch; extra == \"torch\"",
+        "torchvision; extra == \"torch\"",
+        "tensorflow; extra == \"engagement\"",
+        "tf2onnx==1.16.0; extra == \"engagement\"",
+        "timm==0.9.*; extra == \"all\"",
+        "torch; extra == \"all\"",
+        "torchvision; extra == \"all\"",
+        "tensorflow; extra == \"all\"",
+        "tf2onnx==1.16.0; extra == \"all\""
+      ],
+      "license": null
+    },
+    "deepface": {
+      "version": "0.0.105",
+      "requires_python": ">=3.8",
+      "requires_dist": [
+        "requests>=2.27.1",
+        "numpy>=1.14.0",
+        "gdown>=3.10.1",
+        "tqdm>=4.30.0",
+        "opencv-contrib-python-headless>=4.5.5.64",
+        "onnxruntime>=1.13.0",
+        "retina-face>=0.0.19",
+        "pandas>=0.23.4",
+        "Flask>=1.1.2; extra == \"api\"",
+        "flask-cors>=4.0.1; extra == \"api\"",
+        "gunicorn>=20.1.0; extra == \"api\"",
+        "python-dotenv>=1.0.1; extra == \"api\"",
+        "fire>=0.4.0; extra == \"cli\"",
+        "grpcio>=1.48.0; extra == \"grpc\"",
+        "grpcio-tools>=1.48.0; extra == \"grpc\"",
+        "python-dotenv>=1.0.1; extra == \"grpc\"",
+        "pandas>=0.23.4; extra == \"pandas\"",
+        "torch>=2.1.2; extra == \"pytorch\"",
+        "facenet-pytorch<2.6.0,>=2.5.3; extra == \"pytorch\"",
+        "tensorflow>=1.9.0; extra == \"tensorflow\"",
+        "keras>=2.2.0; extra == \"tensorflow\"",
+        "mtcnn>=0.1.0; extra == \"tensorflow\""
+      ],
+      "license": "MIT"
+    },
+    "fer": {
+      "version": "25.10.3",
+      "requires_python": ">=3.8",
+      "requires_dist": [
+        "matplotlib",
+        "opencv-contrib-python",
+        "tensorflow>=2.0.0",
+        "pandas",
+        "requests",
+        "facenet-pytorch",
+        "tqdm>=4.62.1",
+        "moviepy<2.0,>=1.0.3",
+        "ffmpeg-python>=0.2.0",
+        "Pillow",
+        "pytest; extra == \"dev\"",
+        "coverage; extra == \"dev\"",
+        "sphinx; extra == \"dev\"",
+        "wheel; extra == \"dev\"",
+        "pre-commit; extra == \"dev\"",
+        "black; extra == \"dev\"",
+        "ruff; extra == \"dev\"",
+        "mypy; extra == \"dev\"",
+        "click; extra == \"dev\"",
+        "sphinx; extra == \"docs\"",
+        "coverage; extra == \"tests\"",
+        "pytest; extra == \"tests\""
+      ],
+      "license": "MIT"
+    },
+    "py-feat": {
+      "version": "2.1.5",
+      "requires_python": ">=3.11",
+      "requires_dist": [
+        "pandas>=2.0",
+        "seaborn>=0.13.0",
+        "numexpr>=2.8.5",
+        "numpy>=1.24",
+        "scipy>=1.11",
+        "scikit-learn>=1.3",
+        "h5py>=2.7.0",
+        "Pillow>=6.0.0",
+        "torch>=2.5",
+        "torchvision>=0.20",
+        "timm>=1.0.11",
+        "scikit-image>=0.19",
+        "joblib",
+        "easing_functions",
+        "celluloid",
+        "tqdm",
+        "torchcodec>=0.11",
+        "xgboost>=1.6.0",
+        "huggingface_hub",
+        "safetensors",
+        "skops",
+        "plotly"
+      ],
+      "license": "MIT license"
+    },
+    "cleanlab": {
+      "version": "2.9.0",
+      "requires_python": ">=3.10",
+      "requires_dist": [
+        "numpy>=1.22",
+        "scikit-learn>=1.1",
+        "tqdm>=4.53.0",
+        "pandas>=1.4.0",
+        "termcolor>=2.4.0",
+        "datasets>=2.7.0; extra == \"all\"",
+        "cleanvision>=0.3.6; extra == \"all\"",
+        "matplotlib>=3.5.1; extra == \"all\"",
+        "datasets>=2.7.0; extra == \"datalab\"",
+        "datasets>=2.7.0; extra == \"image\"",
+        "cleanvision>=0.3.6; extra == \"image\""
+      ],
+      "license": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/  TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION  1. Definitions.  \"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.  \"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.  \"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.  \"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.  \"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.  \"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.  \"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).  \"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.  \"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"  \"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.  2. Grant of Copyright License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.  3. Grant of Patent License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.  4. Redistribution. You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:  (a) You must give any other recipients of the Work or Derivative Works a copy of this License; and  (b) You must cause any modified files to carry prominent notices stating that You changed the files; and  (c) You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and  (d) If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.  You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.  5. Submission of Contributions. Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.  6. Trademarks. This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.  7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.  8. Limitation of Liability. In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.  9. Accepting Warranty or Additional Liability. While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.  END OF TERMS AND CONDITIONS  APPENDIX: How to apply the Apache License to your work.  To apply the Apache License to your work, attach the following boilerplate notice, with the fields enclosed by brackets \"[]\" replaced with your own identifying information. (Don't include the brackets!)  The text should be enclosed in the appropriate comment syntax for the file format. We also recommend that a file or class name and description of purpose be included on the same \"printed page\" as the copyright notice for easier identification within third-party archives.  Copyright [yyyy] [name of copyright owner]  Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at  http://www.apache.org/licenses/LICENSE-2.0  Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. "
+    },
+    "onnxruntime": {
+      "version": "1.32.0",
+      "requires_python": ">=3.11",
+      "requires_dist": [
+        "flatbuffers",
+        "numpy>=1.21.6",
+        "packaging",
+        "protobuf>=4.25.8",
+        "sympy; extra == \"symbolic\"",
+        "ml_dtypes; extra == \"quantization\""
+      ],
+      "license": "MIT License"
+    }
+  }
+}

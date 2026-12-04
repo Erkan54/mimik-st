@@ -1,0 +1,102 @@
+{
+  "samples": 74694,
+  "pixel_shape": [
+    74694,
+    1,
+    128,
+    128
+  ],
+  "labels": {
+    "neutral": 0,
+    "smile": 1,
+    "sad_face": 2,
+    "crying_face": 3,
+    "anger": 4,
+    "fear": 5,
+    "disgust": 6,
+    "surprise": 7
+  },
+  "class_counts": {
+    "smile": 19213,
+    "neutral": 11133,
+    "crying_face": 98,
+    "sad_face": 11990,
+    "anger": 10584,
+    "disgust": 3590,
+    "fear": 8367,
+    "surprise": 9719
+  },
+  "source_counts": {
+    "faces": 403,
+    "korean_smile": 1030,
+    "gffd_raw": 1771,
+    "het_v5": 375,
+    "emocam": 6365,
+    "emotion_coco": 18780,
+    "fer_csv": 33975,
+    "phone_faces": 11995
+  },
+  "splits": {
+    "train": {
+      "smile": 14300,
+      "neutral": 8281,
+      "sad_face": 9008,
+      "crying_face": 73,
+      "anger": 7865,
+      "disgust": 2819,
+      "fear": 6196,
+      "surprise": 6997
+    },
+    "validation": {
+      "crying_face": 13,
+      "sad_face": 1450,
+      "smile": 2353,
+      "neutral": 1311,
+      "anger": 1259,
+      "surprise": 1291,
+      "fear": 995,
+      "disgust": 377
+    },
+    "test": {
+      "neutral": 1541,
+      "sad_face": 1532,
+      "smile": 2560,
+      "crying_face": 12,
+      "anger": 1460,
+      "surprise": 1431,
+      "fear": 1176,
+      "disgust": 394
+    }
+  },
+  "exclusions": {
+    "legacy_label_or_content_quarantine": 43095,
+    "unresolved_rotated_emocam_training_derivative": 17338,
+    "no_face_in_unannotated_large_image": 6,
+    "blank_or_low_contrast": 18,
+    "pixel_identical_conflicting_labels": 158,
+    "pixel_exact_duplicate": 1788
+  },
+  "fer_jpeg_audit": {
+    "fer_csv_derivative": 34034,
+    "byte_duplicate": 37740
+  },
+  "manifest_sha256": "a0857ab715f688559facc9b76032e986416e494e5bbcfd7363b9f7325af86883",
+  "images_sha256": "39399c3c8999814aee03a5fb753f48b5b073876c51dbed9cb84d2c244d858ce0",
+  "subject_independent": false,
+  "holdout_policy": "Official FER holdouts plus inherited v2 content holdouts; duplicate graph propagates test before validation before training.",
+  "limitations": [
+    "Landmark geometry gates are not used to reject native 48x48 images.",
+    "Photo-similarity grouping is approximate, not biometric participant recognition.",
+    "Phone and GFFD sources without reliable subject/augmentation lineage are training-only.",
+    "Source expression labels remain unreviewed.",
+    "EEG archive excluded; JPEG copies audited against FER CSV; archive license declarations do not establish all downstream rights."
+  ],
+  "v1_artifact_sha256": {
+    "data/processed/manifest.csv": "2a65f3cd7ba69915bac72c19df4cca966bffdd0e6c14672dc229b8e6c521c5bc",
+    "data/features/features.npz": "93288f97e9e067d1981a0a6426cf69a8013bb330c2fae2a99d26512bb82ff6df",
+    "models/initial_classifier/selection.json": "48f656029f4136005a19397e13bdc2f2d6cd271cc49c8719b13fff3f911a5aca",
+    "models/initial_classifier/mimik_classifier.keras": "f943ed5647eb9ae7ac217e94b4512a36e9c735c4341983b9d6422e9030b028db",
+    "models/initial_classifier/best_mlp.keras": "cd5088d2482c05bfd0ebf9b18de1612c399501d50461c7c717d198fe96b2ee56",
+    "reports/initial_classifier/evaluation_report.json": "bdf2237bf92d1be62de7244eb85d021fd3f9427063f9c1c81c3945843ebd0edf"
+  }
+}

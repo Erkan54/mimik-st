@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "external_model": "emotieff_b2",
+  "local_weight": 0.75,
+  "labels": [
+    "neutral",
+    "smile",
+    "sad_face",
+    "crying_face",
+    "anger",
+    "fear",
+    "disgust",
+    "surprise"
+  ],
+  "class_count": 8,
+  "selection_sha256": "6da37e3deea8e2b14ce2b23f13105a66f66614a32b3f26f8a23907991779e619",
+  "registry_sha256": "248af57923cbcbd4c18a235bb826192919a5bd0c0de787f16b2bbb51301f3682",
+  "local_export_sha256": "e53b031f16d5882dcd6176a636486b93fffab834a7170ac2dcf9b6a52f255f6c",
+  "validation_score": 0.685802111101935,
+  "model_label": "GitHub ifade modeli + yerel ağlama başlığı",
+  "input_color": "replicated_grayscale",
+  "research_provenance_review": "reports/github_integrations/research_inventory.json"
+}

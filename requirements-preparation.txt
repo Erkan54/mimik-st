@@ -1,0 +1,3 @@
+# Dataset inspection only. The camera prototype keeps its own environment.
+numpy>=1.23
+Pillow>=9.1

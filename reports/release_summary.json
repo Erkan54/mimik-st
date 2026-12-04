@@ -1,0 +1,15 @@
+{
+  "release_date": "2026-12-04",
+  "method": "75% local V3 + 25% EmotiEffLib B2; local crying probability retained",
+  "test_samples": 10106,
+  "raw_accuracy": 0.7058183257470809,
+  "weighted_accuracy": 0.716792687055637,
+  "weighted_macro_f1": 0.6700823069729382,
+  "mobile_validated": false,
+  "unseen_person_camera_validated": false,
+  "external_pretraining_overlap_excluded": false,
+  "fine_profiles_expert_validated": false,
+  "source_contains_face_photos": false,
+  "source_contains_binary_weights": false,
+  "runtime_distribution": "separate local runtime package"
+}

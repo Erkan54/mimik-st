@@ -1,0 +1,26 @@
+{
+  "candidates": [
+    "emotieff_b0",
+    "emotieff_b2",
+    "deepface"
+  ],
+  "local_weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selection": ".7 full validation weighted Macro-F1 + .3 common validation weighted Macro-F1; tie favors local model",
+  "external_preprocessing": "The same saved grayscale 128x128 crops, resized/normalized to each upstream input contract",
+  "class_contract": "Seven shared labels; contempt discarded and renormalized; crying probability always comes from the local CNN",
+  "upstream_training_overlap_unknown": true,
+  "test_used_for_selection": false,
+  "registry_sha256": "248af57923cbcbd4c18a235bb826192919a5bd0c0de787f16b2bbb51301f3682",
+  "local_export_sha256": "e53b031f16d5882dcd6176a636486b93fffab834a7170ac2dcf9b6a52f255f6c",
+  "manifest_sha256": "a0857ab715f688559facc9b76032e986416e494e5bbcfd7363b9f7325af86883",
+  "code_sha256": {
+    "benchmark_github_models.py": "4e4b1dd9a615d70acfe44df302d3585435ed60079246d29d3e49de825053c96f",
+    "github_expression_runtime.py": "3748ad9ba8a3351c4210baaa391cd6cef5d45c07f835e4a833afc70186dd2d23"
+  }
+}

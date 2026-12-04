@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "deepface",
+      "path": "models/github/deepface_emotion.onnx",
+      "sha256": "2131942f16003c515f6b1fb09827f9eef111048f033bcc477fbb71f0d446f2a9",
+      "bytes": 5947004,
+      "url": "https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.onnx",
+      "source_repository": "serengil/deepface",
+      "labels": [
+        "anger",
+        "disgust",
+        "fear",
+        "smile",
+        "sad_face",
+        "surprise",
+        "neutral"
+      ],
+      "input_size": 48,
+      "normalization": "raw_0_255_nhwc",
+      "input_color": "replicated_grayscale",
+      "runtime": "onnx",
+      "code_license": "MIT",
+      "weight_provenance": "Upstream pretrained artifact; source-data/model rights are separate from code license.",
+      "evaluation_overlap": "Upstream training image identities cannot be fully audited against local web image sources.",
+      "crying_supported": false
+    },
+    {
+      "id": "emotieff_b0",
+      "path": "models/github/enet_b0_8_best_vgaf.onnx",
+      "sha256": "fa07e841fd06c7a67ee651ea4e6e4a3a2bb5695f47b37a7da50492526f59c898",
+      "bytes": 16039595,
+      "url": "https://raw.githubusercontent.com/sb-ai-lab/EmotiEffLib/8de2d590c5d6174cd6c381848db64da54daff46f/models/affectnet_emotions/onnx/enet_b0_8_best_vgaf.onnx",
+      "source_repository": "sb-ai-lab/EmotiEffLib",
+      "labels": [
+        "anger",
+        "contempt",
+        "disgust",
+        "fear",
+        "smile",
+        "neutral",
+        "sad_face",
+        "surprise"
+      ],
+      "input_size": 224,
+      "normalization": "imagenet_rgb",
+      "input_color": "replicated_grayscale",
+      "runtime": "onnx",
+      "code_license": "Apache-2.0",
+      "weight_provenance": "Upstream pretrained artifact; source-data/model rights are separate from code license.",
+      "evaluation_overlap": "Upstream training image identities cannot be fully audited against local web image sources.",
+      "crying_supported": false
+    },
+    {
+      "id": "emotieff_b2",
+      "path": "models/github/enet_b2_7.onnx",
+      "sha256": "7863032d8c0c0bc259aa0dd7b8ebf6b607af454e7a0ea82be2b37767914ecd0f",
+      "bytes": 30774088,
+      "url": "https://raw.githubusercontent.com/sb-ai-lab/EmotiEffLib/8de2d590c5d6174cd6c381848db64da54daff46f/models/affectnet_emotions/onnx/enet_b2_7.onnx",
+      "source_repository": "sb-ai-lab/EmotiEffLib",
+      "labels": [
+        "anger",
+        "disgust",
+        "fear",
+        "smile",
+        "neutral",
+        "sad_face",
+        "surprise"
+      ],
+      "input_size": 260,
+      "normalization": "imagenet_rgb",
+      "input_color": "replicated_grayscale",
+      "runtime": "onnx",
+      "code_license": "Apache-2.0",
+      "weight_provenance": "Upstream pretrained artifact; source-data/model rights are separate from code license.",
+      "evaluation_overlap": "Upstream training image identities cannot be fully audited against local web image sources.",
+      "crying_supported": false
+    }
+  ],
+  "scope": "Expression-only research integration. No identity, age, gender, or ethnicity inference is enabled."
+}

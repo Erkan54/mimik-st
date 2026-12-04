@@ -1,0 +1,25 @@
+{
+  "ferplus_source": "https://github.com/microsoft/FERPlus",
+  "ferplus_sha256": "9206e20d62f56475939f516847d61753e4860caeac9718b560129541b776fc2c",
+  "ferplus_annotations": 35887,
+  "ferplus_counts": {
+    "training_matched": 22079,
+    "training_confident_in_scope": 16727,
+    "training_confident_disagreement": 4701,
+    "heldout_reference_only": 13646,
+    "not_in_frozen_corpus": 162
+  },
+  "new_independent_images_added": 0,
+  "ferplus_join": "Original CSV row order; never the filename counter, which skips NF rows",
+  "cleanlab": {
+    "version": "2.9.0",
+    "validation_samples": 9049,
+    "review_candidates": 1832,
+    "probability_source": "local V3 model predictions on held-out validation images",
+    "test_used_for_review": false,
+    "automatic_relabeling": false
+  },
+  "frozen_manifest_unchanged": true,
+  "v1_unchanged": true,
+  "next_training_input": "data/ferplus_overlay/training_label_suggestions.csv"
+}

@@ -1,0 +1,13 @@
+# Windows x64, Python 3.10. Install CUDA wheels first (Mimik_Studio_Kur.cmd).
+# Keep separate from the older TensorFlow training environment.
+numpy==1.26.4
+Pillow==11.3.0
+pillow-heif==1.0.0
+mediapipe==0.10.21
+protobuf==4.25.9
+opencv-contrib-python==4.11.0.86
+PySide6-Essentials==6.8.3
+scikit-learn==1.7.1
+matplotlib==3.10.9
+tzdata==2026.6
+onnxruntime-gpu==1.23.2

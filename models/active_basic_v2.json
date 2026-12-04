@@ -1,0 +1,5 @@
+{
+  "runtime_path": "models/basic_v2_extended/runtime.json",
+  "runtime_sha256": "ce9a456d4a01b93d5c1d0ba39fabea998e811525157698d2f32e5fde79fceb3e",
+  "selection_scope": "validation only"
+}

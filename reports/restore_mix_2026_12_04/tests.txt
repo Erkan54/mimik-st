@@ -1,0 +1,108 @@
+.venv-pixels\Scripts\python.exe : test_all_scores_finite_and_tracking_reset_clears_stale_state (test_acting_rules.Actin
+gRuleTests) ... ok
+At line:2 char:1
++ .venv-pixels\Scripts\python.exe -m unittest discover -s tests -v *> r ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_all_scores...leTests) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_ambiguous_sad_smiles_are_not_forced_apart (test_acting_rules.ActingRuleTests) ... ok
+test_forty_unique_profiles_scenarios_and_valid_targets (test_acting_rules.ActingRuleTests) ... ok
+test_geometry_is_invariant_to_translation_uniform_scale_and_roll (test_acting_rules.ActingRuleTests) ... ok
+test_insufficient_calibration_and_nonfinite_points_fail (test_acting_rules.ActingRuleTests) ... ok
+test_jaw_opening_alone_does_not_create_a_smile (test_acting_rules.ActingRuleTests) ... ok
+test_neutral_and_brow_lowering_are_relative_to_calibration (test_acting_rules.ActingRuleTests) ... ok
+test_neutral_cannot_score_for_missing_anger_movements (test_acting_rules.ActingRuleTests) ... ok
+test_recalibration_discards_references_from_old_baseline (test_acting_rules.ActingRuleTests) ... ok
+test_reference_requires_visible_movement (test_acting_rules.ActingRuleTests) ... ok
+test_repeated_opening_requires_motion_and_does_not_reward_a_still_pose (test_acting_rules.ActingRuleTests) ... ok
+test_session_pauses_without_valid_measurements (test_acting_rules.ActingRuleTests) ... ok
+test_single_onset_is_not_repeated_opening (test_acting_rules.ActingRuleTests) ... ok
+test_smile_and_frown_combination_prefers_compound_recipe (test_acting_rules.ActingRuleTests) ... ok
+test_box_clipping_keeps_stored_pixels_and_valid_alias (test_basic_v2_preparation.EightClassPreparationTests) ... ok
+test_changed_prepared_source_fails_instead_of_relabelling (test_basic_v2_preparation.EightClassPreparationTests) ... ok
+test_folder_adjectives_map_to_the_intended_basic_class (test_basic_v2_preparation.EightClassPreparationTests) ... ok
+test_overlapping_different_emotion_boxes_are_both_quarantined (test_basic_v2_preparation.EightClassPreparationTests) ..
+. ok
+test_changed_or_outside_source_artifacts_are_rejected (test_basic_v2_runtime.PortableEightClassTests) ... ok
+test_eight_outputs_and_uncertain_uniform_prediction (test_basic_v2_runtime.PortableEightClassTests) ... ok
+test_label_feature_order_and_wrong_output_width_are_rejected (test_basic_v2_runtime.PortableEightClassTests) ... ok
+test_malformed_inputs_and_nonpositive_scale_fail (test_basic_v2_runtime.PortableEightClassTests) ... ok
+test_confidence_tuning_refuses_test_data (test_basic_v2_training.EightClassTrainingTests) ... ok
+test_eight_training_class_weights_and_variance_floor (test_basic_v2_training.EightClassTrainingTests) ... ok
+test_forest_export_matches_native_batch_and_camera_prediction (test_basic_v2_training.EightClassTrainingTests) ... ok
+test_macro_f1_includes_all_eight_classes_and_failed_crying (test_basic_v2_training.EightClassTrainingTests) ... ok
+test_closed_eyes_are_not_an_automatic_quality_failure (test_extract_features.FeatureContractTests) ... ok
+test_invalid_scores_are_not_silently_clipped (test_extract_features.FeatureContractTests) ... ok
+test_missing_duplicate_and_unknown_names_fail_instead_of_shifting_columns (test_extract_features.FeatureContractTests) 
+... ok
+test_named_mapping_is_independent_of_category_list_order (test_extract_features.FeatureContractTests) ... ok
+test_no_face_is_rejected (test_extract_features.FeatureContractTests) ... ok
+test_single_front_face_is_accepted (test_extract_features.FeatureContractTests) ... ok
+test_small_and_border_cut_faces_are_rejected (test_extract_features.FeatureContractTests) ... ok
+test_small_background_face_does_not_select_the_wrong_coefficients (test_extract_features.FeatureContractTests) ... ok
+test_two_similar_size_faces_are_ambiguous (test_extract_features.FeatureContractTests) ... ok
+test_yaw_rotation_and_invalid_transform (test_extract_features.FeatureContractTests) ... ok
+test_asymmetric_input_is_not_horizontally_mirrored (test_extract_features.FeatureExtractionTests) ... ok
+test_cache_key_tracks_image_crop_and_runtime_contract (test_extract_features.FeatureExtractionTests) ... ok
+test_context_crop_is_rgb_unmirrored_and_integrity_checked (test_extract_features.FeatureExtractionTests) ... ok
+test_exif_policy_cannot_silently_rotate_annotated_boxes (test_extract_features.FeatureExtractionTests) ... ok
+test_exif_rotation_requires_review_instead_of_misaligning_coco_boxes (test_extract_features.FeatureExtractionTests) ...
+ ok
+test_explicit_unannotated_exif_policy_orients_pixels_without_changing_source (test_extract_features.FeatureExtractionTe
+sts) ... ok
+test_manifest_rejects_wrong_class_ids_and_split_leakage (test_extract_features.FeatureExtractionTests) ... ok
+test_npz_audit_alignment_raw_values_and_post_filter_sequence_weights (test_extract_features.FeatureExtractionTests) ...
+ ok
+test_changed_class_dimensions_are_rejected (test_github_expression_runtime.ExternalExpressionTests) ... ok
+test_contempt_is_not_relabelled_as_crying (test_github_expression_runtime.ExternalExpressionTests) ... ok
+test_seven_class_model_preserves_local_crying_probability (test_github_expression_runtime.ExternalExpressionTests) ... 
+ok
+test_archive_only_imports_manifest_assets (test_import_runtime_assets.RuntimeAssetImportTests) ... ok
+test_corrupted_source_never_becomes_a_runtime_model (test_import_runtime_assets.RuntimeAssetImportTests) ... ok
+test_existing_different_model_is_preserved (test_import_runtime_assets.RuntimeAssetImportTests) ... ok
+test_local_import_is_verified_and_repeatable (test_import_runtime_assets.RuntimeAssetImportTests) ... ok
+test_manifest_cannot_escape_application_directory (test_import_runtime_assets.RuntimeAssetImportTests) ... ok
+test_archive_paths_are_validated_before_extraction (test_incoming_v2.IncomingPhotoTests) ... ok
+test_conflicting_labels_and_old_test_overlap_are_quarantined (test_incoming_v2.IncomingPhotoTests) ... ok
+test_mental_state_and_group_labels_are_not_silently_mapped (test_incoming_v2.IncomingPhotoTests) ... ok
+test_noise_grouping_requires_layout_and_image_similarity (test_incoming_v2.IncomingPhotoTests) ... ok
+test_stream_extraction_is_repeatable_and_protects_changed_raw_files (test_incoming_v2.IncomingPhotoTests) ... ok
+test_archive_traversal_is_rejected_before_any_files_are_written (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_changed_raw_file_is_not_silently_overwritten (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_class_mapping_does_not_promote_masks_or_unknown_classes (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_exact_duplicates_keep_only_one_candidate (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_explicit_visual_review_excludes_variant_without_approving_label (test_prepare_dataset.DatasetPreparationTests) ...
+ ok
+test_image_decode_and_invalid_bbox_are_checked (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_leakage_check_rejects_a_split_session (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_multiple_faces_in_one_image_share_a_group_but_keep_labels (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_original_filename_collision_does_not_imply_same_identity (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_same_content_with_different_labels_is_quarantined (test_prepare_dataset.DatasetPreparationTests) ... ok
+test_session_splits_are_reproducible_and_sequence_weights_are_balanced (test_prepare_dataset.DatasetPreparationTests) .
+.. ok
+test_visual_duplicate_review_cannot_silently_resolve_conflicting_labels (test_prepare_dataset.DatasetPreparationTests) 
+... ok
+test_all_forty_profiles_select_their_own_scenario (test_studio_ui.StudioUITests) ... ok
+test_completed_session_is_shown_without_saving_camera_frames (test_studio_ui.StudioUITests) ... ok
+test_face_loss_clears_old_score_and_class_probabilities (test_studio_ui.StudioUITests) ... ok
+test_installed_model_choices_preserve_local_and_geometry_options (test_studio_ui.StudioUITests) ... ok
+test_no_camera_does_not_enable_scoring_controls (test_studio_ui.StudioUITests) ... ok
+test_personal_reference_shows_new_motion_keys_and_all_forty_scores (test_studio_ui.StudioUITests) ... ok
+test_photo_au_results_do_not_replace_the_live_exercise_score (test_studio_ui.StudioUITests) ... ok
+test_partial_extraction_and_wrong_feature_order_are_rejected (test_train_model.BundleValidationTests) ... ok
+test_logistic_keras_export_preserves_raw_input_predictions_after_reload (test_train_model.KerasExportTests) ... skipped
+ 'TensorFlow tests require .venv-training'
+test_confidence_selection_is_validation_only_and_keeps_coverage (test_train_model.ModelUtilityTests) ... ok
+test_constant_features_have_a_finite_variance_floor (test_train_model.ModelUtilityTests) ... ok
+test_four_class_macro_f1_includes_a_missed_crying_class (test_train_model.ModelUtilityTests) ... ok
+test_frozen_selection_detects_modified_model (test_train_model.ModelUtilityTests) ... ok
+test_normalization_refuses_validation_or_test_rows (test_train_model.ModelUtilityTests) ... ok
+test_normalization_respects_sequence_mass_and_balances_training_classes (test_train_model.ModelUtilityTests) ... ok
+test_probability_validation_rejects_invalid_outputs (test_train_model.ModelUtilityTests) ... ok
+test_validation_loss_weights_cannot_use_the_test_partition (test_train_model.ModelUtilityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 86 tests in 4.401s
+
+OK (skipped=1)

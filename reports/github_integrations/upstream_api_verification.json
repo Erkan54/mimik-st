@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": {
+    "emotieff_b0": {
+      "upstream_api_called": true,
+      "max_abs_difference": 1.754007681320502e-07
+    },
+    "emotieff_b2": {
+      "upstream_api_called": true,
+      "max_abs_difference": 5.355899516945595e-08
+    },
+    "deepface": {
+      "upstream_api_called": true,
+      "analyze_emotion_only_passed": true,
+      "max_abs_difference": 0.0
+    }
+  },
+  "versions": {
+    "emotiefflib": "1.1.1",
+    "deepface": "0.0.105",
+    "cleanlab": "2.9.0",
+    "onnxruntime": "1.23.2"
+  },
+  "identity_age_gender_ethnicity_inference_enabled": false
+}

@@ -1,0 +1,2673 @@
+{
+  "version": 1,
+  "minimum_count": 30,
+  "profiles": [
+    {
+      "id": "E001",
+      "slug": "neutral",
+      "title_tr": "Nötr / dinlenik",
+      "parents": [
+        "neutral"
+      ],
+      "geometry": [
+        "G01",
+        "G02",
+        "G03",
+        "G07",
+        "G08",
+        "G12"
+      ],
+      "hypothesis_tr": "Kalibrasyon çevresinde düşük hareket ve kararlı konturlar.",
+      "temporal": "stable",
+      "context_or_reference_required": false,
+      "targets": {
+        "G01": [
+          0,
+          0.12,
+          1
+        ],
+        "G02": [
+          0,
+          0.12,
+          1
+        ],
+        "G03": [
+          0,
+          0.12,
+          1
+        ],
+        "G07": [
+          0,
+          0.12,
+          1
+        ],
+        "G08": [
+          0,
+          0.12,
+          1
+        ],
+        "G12": [
+          0,
+          0.12,
+          1
+        ]
+      },
+      "scenario": {
+        "title": "Perde açılmadan",
+        "setup": "Sahne henüz başlamadı. Bir sandalyede sakin biçimde bekliyorsun.",
+        "direction": "Yüzünü dinlendir; kaşlarını ve dudaklarını serbest bırak."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E002",
+      "slug": "slight_smile",
+      "title_tr": "Hafif tebessüm",
+      "parents": [
+        "smile"
+      ],
+      "geometry": [
+        "G07",
+        "G15",
+        "G16"
+      ],
+      "hypothesis_tr": "Hafif köşe yükselmesi; düşük çene açıklığı destekleyebilir.",
+      "temporal": "hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G07": [
+          0.18,
+          0.45,
+          2
+        ],
+        "G10": [
+          0.08,
+          0.4,
+          0.7
+        ],
+        "G12": [
+          0,
+          0.25,
+          0.7
+        ]
+      },
+      "scenario": {
+        "title": "Küçük sır",
+        "setup": "Arkadaşın sana güzel bir sürprizin sırrını verdi. Kimseye belli etmemeye çalışıyorsun.",
+        "direction": "Dudak köşelerinde küçük bir tebessüm oluştur."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E003",
+      "slug": "broad_smile",
+      "title_tr": "Geniş gülümseme",
+      "parents": [
+        "smile"
+      ],
+      "geometry": [
+        "G07",
+        "G10",
+        "G15",
+        "G04"
+      ],
+      "hypothesis_tr": "Belirgin köşe yükselmesi ve ağız genişlemesi; yanak/göz katılımı ayrı ölçülür.",
+      "temporal": "hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G07": [
+          0.55,
+          1,
+          2
+        ],
+        "G10": [
+          0.25,
+          0.85,
+          1
+        ],
+        "G15": [
+          0.15,
+          0.75,
+          0.7
+        ]
+      },
+      "scenario": {
+        "title": "Beklenen buluşma",
+        "setup": "Uzun zamandır görmediğin bir dostun kapıdan giriyor.",
+        "direction": "Tebessümü genişlet; yanaklarının da harekete katılmasına izin ver."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E004",
+      "slug": "joyful_excitation",
+      "title_tr": "Sevinçli heyecan",
+      "parents": [
+        "smile",
+        "surprise"
+      ],
+      "geometry": [
+        "G07",
+        "G02",
+        "G05",
+        "G12"
+      ],
+      "hypothesis_tr": "Gülümseme bileşenine kaş/göz açılma ve dinamik geçiş eşlik eder.",
+      "temporal": "rapid_onset",
+      "context_or_reference_required": true,
+      "targets": {
+        "G07": [
+          0.45,
+          1,
+          2
+        ],
+        "G02": [
+          0.25,
+          0.8,
+          1
+        ],
+        "G05": [
+          0.18,
+          0.7,
+          1
+        ],
+        "G12": [
+          0.15,
+          0.6,
+          0.7
+        ]
+      },
+      "scenario": {
+        "title": "Rol senin",
+        "setup": "Çok istediğin rol için seçildiğini az önce öğrendin.",
+        "direction": "Gülümsemene kaş ve göz açılmasını ekle."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E005",
+      "slug": "laughing_appearance",
+      "title_tr": "Kahkaha görünümü",
+      "parents": [
+        "smile"
+      ],
+      "geometry": [
+        "G07",
+        "G12",
+        "G04",
+        "G15"
+      ],
+      "hypothesis_tr": "Köşe yükselmesiyle birlikte tekrarlayan ağız/çene değişimi; sesli kahkaha iddiası yapılmaz.",
+      "temporal": "repeated_opening",
+      "context_or_reference_required": false,
+      "targets": {
+        "G07": [
+          0.55,
+          1,
+          2
+        ],
+        "G12": [
+          0.35,
+          1,
+          1.3
+        ],
+        "G04": [
+          0.15,
+          0.65,
+          0.7
+        ]
+      },
+      "scenario": {
+        "title": "Komik an",
+        "setup": "Provadaki arkadaşın repliği beklenmedik biçimde söyledi; sahnedeki komik anı oynuyorsun.",
+        "direction": "Gülümsemeden ağız açılmasına geç; hareketi birkaç kez tekrarla."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E006",
+      "slug": "suppressed_laughter",
+      "title_tr": "Gülmeyi tutma",
+      "parents": [
+        "smile"
+      ],
+      "geometry": [
+        "G07",
+        "G09",
+        "G15",
+        "G16"
+      ],
+      "hypothesis_tr": "Kısa gülümseme başlangıçları, kapalı/sıkılı dudak ve hareketi geri çekme.",
+      "temporal": "onset_suppression",
+      "context_or_reference_required": true,
+      "targets": {
+        "G07": [
+          0.18,
+          0.55,
+          1.5
+        ],
+        "G09": [
+          0.2,
+          0.7,
+          1.2
+        ],
+        "G12": [
+          0,
+          0.2,
+          1
+        ]
+      },
+      "scenario": {
+        "title": "Ciddi toplantı",
+        "setup": "Ciddi kalman gereken bir toplantıda komik bir şey duydun.",
+        "direction": "Gülümseme başlasın, sonra dudaklarını tutarak geri çek."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E007",
+      "slug": "sadness",
+      "title_tr": "Hüzünlü ifade",
+      "parents": [
+        "sad_face"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G08",
+        "G09"
+      ],
+      "hypothesis_tr": "İç kaş yükselmesi ve/veya köşe alçalması; birden fazla geçerli şablon gerekir.",
+      "temporal": "slow_hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G02": [
+          0.2,
+          0.65,
+          1.5
+        ],
+        "G08": [
+          0.2,
+          0.65,
+          1.5
+        ],
+        "G07": [
+          0,
+          0.15,
+          0.6
+        ]
+      },
+      "scenario": {
+        "title": "Boş koltuk",
+        "setup": "Beraber izlemeyi planladığınız oyunda yanındaki koltuk boş kalıyor.",
+        "direction": "Kaş içlerine hafif yükselme, ağız köşelerine aşağı yön ver."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E008",
+      "slug": "hurt_appearance",
+      "title_tr": "Kırgınlık görünümü",
+      "parents": [
+        "sad_face"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G08",
+        "G09"
+      ],
+      "hypothesis_tr": "Hüzün örüntüsüne dudak tutma eklenen eğitmen referansı; tek başına yüzle niyet ayrılmaz.",
+      "temporal": "hold",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.25,
+          0.65,
+          1.2
+        ],
+        "G03": [
+          0.15,
+          0.55,
+          1
+        ],
+        "G09": [
+          0.2,
+          0.6,
+          1
+        ],
+        "G08": [
+          0.15,
+          0.55,
+          1
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Tutulmayan söz",
+        "setup": "Bir arkadaşın senin için önemli olan sözünü yine tutmadı.",
+        "direction": "Üzgün üst yüzü korurken dudaklarını hafifçe tut."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E009",
+      "slug": "disappointment_appearance",
+      "title_tr": "Hayal kırıklığı görünümü",
+      "parents": [
+        "sad_face",
+        "neutral"
+      ],
+      "geometry": [
+        "G02",
+        "G08",
+        "G09",
+        "G12"
+      ],
+      "hypothesis_tr": "Önceki ifadeden gevşeme ve üzgün kontura geçiş; sahne/hedef bilgisi gerekir.",
+      "temporal": "release_then_sadness",
+      "context_or_reference_required": true,
+      "targets": {
+        "G08": [
+          0.2,
+          0.6,
+          1.5
+        ],
+        "G02": [
+          0.1,
+          0.45,
+          0.8
+        ],
+        "G12": [
+          0.05,
+          0.35,
+          0.7
+        ],
+        "G07": [
+          0,
+          0.12,
+          0.6
+        ]
+      },
+      "scenario": {
+        "title": "Son seçme",
+        "setup": "İyi geçen seçmenin ardından rolün başka bir oyuncuya verildiğini duyuyorsun.",
+        "direction": "Önce durakla; yüzündeki beklenti yavaşça çözülsün."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E010",
+      "slug": "suppressed_sadness",
+      "title_tr": "Üzüntüyü bastırma",
+      "parents": [
+        "sad_face",
+        "neutral"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G09",
+        "G08"
+      ],
+      "hypothesis_tr": "Üzgün üst yüz, dudak tutma ve hareketin geri çekilmesi; kişiye göre referans.",
+      "temporal": "onset_suppression",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.2,
+          0.6,
+          1.3
+        ],
+        "G03": [
+          0.15,
+          0.6,
+          1
+        ],
+        "G09": [
+          0.3,
+          0.8,
+          1.5
+        ],
+        "G12": [
+          0,
+          0.2,
+          0.8
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "İyiyim demek",
+        "setup": "Hayal kırıklığı yaşıyorsun ama konuşmayı sakince sürdürmen gerekiyor.",
+        "direction": "Üzgün üst yüzü koru; ağız hareketini kontrollü tut."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E011",
+      "slug": "tearful_appearance",
+      "title_tr": "Ağlamaklı yüz",
+      "parents": [
+        "sad_face",
+        "crying_face"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G04",
+        "G08",
+        "G09"
+      ],
+      "hypothesis_tr": "Kaş/göz ve ağız örüntüsü birlikte; gözyaşı varlığı landmarklardan varsayılmaz.",
+      "temporal": "hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G02": [
+          0.3,
+          0.8,
+          1.5
+        ],
+        "G03": [
+          0.15,
+          0.6,
+          1
+        ],
+        "G08": [
+          0.2,
+          0.75,
+          1.2
+        ],
+        "G04": [
+          0.12,
+          0.6,
+          0.8
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Duygulu mektup",
+        "setup": "Bir karakter, kendisine değer verildiğini anlatan eski bir mektubu okuyor.",
+        "direction": "Kaş, göz ve ağız hareketlerini birlikte ağlamaklı bir biçime getir."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E012",
+      "slug": "held_back_crying",
+      "title_tr": "Ağlamayı tutma",
+      "parents": [
+        "crying_face",
+        "sad_face"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G09",
+        "G11",
+        "G06"
+      ],
+      "hypothesis_tr": "Ağlamaklı üst yüzle dudak tutma/büzme ve baskılama zamanlaması.",
+      "temporal": "onset_suppression",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.25,
+          0.75,
+          1.3
+        ],
+        "G03": [
+          0.2,
+          0.65,
+          1
+        ],
+        "G09": [
+          0.35,
+          0.85,
+          1.5
+        ],
+        "G11": [
+          0.12,
+          0.6,
+          0.7
+        ],
+        "G12": [
+          0,
+          0.25,
+          0.7
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Veda peronu",
+        "setup": "Bir süre ayrı kalacağın birine veda ederken gözyaşını tutmaya çalışan karakteri oynuyorsun.",
+        "direction": "Ağlamaklı üst yüze kontrollü dudak sıkmayı ekle."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E013",
+      "slug": "silent_crying_appearance",
+      "title_tr": "Sessiz ağlama görünümü",
+      "parents": [
+        "crying_face"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G04",
+        "G08",
+        "G12"
+      ],
+      "hypothesis_tr": "Referans ağlama konturu ve sınırlı çene hareketi; sessizlik ses olmadan doğrulanmaz.",
+      "temporal": "sustained",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.35,
+          0.85,
+          1.5
+        ],
+        "G03": [
+          0.2,
+          0.7,
+          1
+        ],
+        "G08": [
+          0.3,
+          0.8,
+          1.4
+        ],
+        "G04": [
+          0.2,
+          0.7,
+          0.8
+        ],
+        "G12": [
+          0,
+          0.3,
+          0.6
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Yalnız kalınca",
+        "setup": "Karakter kalabalıktan uzaklaşıyor ve sakladığı üzüntüyü yüzünde bırakıyor.",
+        "direction": "İfadeyi sessiz ağlama referansı gibi koru; çeneyi abartma."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E014",
+      "slug": "sobbing_appearance",
+      "title_tr": "Hıçkırıklı ağlama görünümü",
+      "parents": [
+        "crying_face"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G06",
+        "G12",
+        "G10"
+      ],
+      "hypothesis_tr": "Ağlama hedefine eşlik eden ritmik ağız/göz hareketleri; gerçek hıçkırık saptaması değildir.",
+      "temporal": "irregular_repeated_opening",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.35,
+          0.9,
+          1.2
+        ],
+        "G03": [
+          0.25,
+          0.8,
+          1
+        ],
+        "G12": [
+          0.3,
+          0.9,
+          1.4
+        ],
+        "G10": [
+          0.15,
+          0.65,
+          0.7
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Toparlanmaya çalışmak",
+        "setup": "Duygusal bir sahnede karakter konuşmaya yeniden başlamaya çalışıyor.",
+        "direction": "Ağlama biçimine küçük, aralıklı ağız açılmaları ekle."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E015",
+      "slug": "irritation",
+      "title_tr": "Rahatsızlık görünümü",
+      "parents": [
+        "anger",
+        "disgust"
+      ],
+      "geometry": [
+        "G01",
+        "G03",
+        "G09",
+        "G16"
+      ],
+      "hypothesis_tr": "Hafif çatma ve dudak sıkma/asimetri; odaklanma ile karışabilir.",
+      "temporal": "short_hold",
+      "context_or_reference_required": true,
+      "targets": {
+        "G01": [
+          0.12,
+          0.4,
+          1
+        ],
+        "G03": [
+          0.15,
+          0.45,
+          1
+        ],
+        "G09": [
+          0.15,
+          0.5,
+          1
+        ],
+        "G07": [
+          0,
+          0.2,
+          0.6
+        ]
+      },
+      "scenario": {
+        "title": "Sözün kesildi",
+        "setup": "Bir fikrini anlatırken üçüncü kez sözün kesiliyor.",
+        "direction": "Hafif kaş çatma ve dudak tutmayla rahatsızlığı göster."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E016",
+      "slug": "mild_anger",
+      "title_tr": "Hafif kızgınlık",
+      "parents": [
+        "anger"
+      ],
+      "geometry": [
+        "G01",
+        "G03",
+        "G04",
+        "G09"
+      ],
+      "hypothesis_tr": "İç kaş alçalması/yakınlaşmasına kapak veya ağız sıkılması desteği.",
+      "temporal": "hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G01": [
+          0.25,
+          0.6,
+          1.6
+        ],
+        "G03": [
+          0.2,
+          0.65,
+          1.5
+        ],
+        "G04": [
+          0.12,
+          0.5,
+          0.8
+        ],
+        "G09": [
+          0.15,
+          0.6,
+          0.7
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Sıradaki haksızlık",
+        "setup": "Sıra sana gelmişken biri önüne geçiyor.",
+        "direction": "Kaşlarının iç kısmını indirip birbirine yaklaştır."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E017",
+      "slug": "restrained_anger",
+      "title_tr": "Bastırılmış öfke",
+      "parents": [
+        "anger"
+      ],
+      "geometry": [
+        "G01",
+        "G03",
+        "G09",
+        "G10"
+      ],
+      "hypothesis_tr": "Belirgin üst yüz gerilimi ve kontrollü/sıkılı ağız; baskılama referansla değerlendirilir.",
+      "temporal": "sustained_tension",
+      "context_or_reference_required": true,
+      "targets": {
+        "G01": [
+          0.35,
+          0.8,
+          1.5
+        ],
+        "G03": [
+          0.3,
+          0.85,
+          1.4
+        ],
+        "G09": [
+          0.4,
+          0.9,
+          1.5
+        ],
+        "G12": [
+          0,
+          0.2,
+          0.8
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Sakinim",
+        "setup": "Toplantıda haksız bir eleştiri duydun. Cevabını kontrollü vermek istiyorsun.",
+        "direction": "Üst yüzdeki gerilimi koru; dudaklarını tut, ağzını açma."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E018",
+      "slug": "strong_anger",
+      "title_tr": "Belirgin öfke",
+      "parents": [
+        "anger"
+      ],
+      "geometry": [
+        "G01",
+        "G03",
+        "G04",
+        "G09",
+        "G14"
+      ],
+      "hypothesis_tr": "Güçlü çatma ve göz/ağız gerilimi; ağız açık ve kapalı ayrı alternatifler.",
+      "temporal": "hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G01": [
+          0.55,
+          1,
+          1.5
+        ],
+        "G03": [
+          0.45,
+          1,
+          1.5
+        ],
+        "G04": [
+          0.25,
+          0.8,
+          1
+        ],
+        "G09": [
+          0.2,
+          0.9,
+          0.7
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Sınır aşıldı",
+        "setup": "Karakterin emeği, gözünün önünde küçümseniyor.",
+        "direction": "Çatmayı belirginleştir; göz ve ağız gerilimini birlikte kullan."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E019",
+      "slug": "angry_outburst_appearance",
+      "title_tr": "Öfkeli çıkış görünümü",
+      "parents": [
+        "anger"
+      ],
+      "geometry": [
+        "G01",
+        "G03",
+        "G12",
+        "G10",
+        "G14"
+      ],
+      "hypothesis_tr": "Kızgın üst yüzle hızlı ağız açılması ve gerilme; bağırma ses olmadan doğrulanmaz.",
+      "temporal": "rapid_onset_opening",
+      "context_or_reference_required": true,
+      "targets": {
+        "G01": [
+          0.45,
+          1,
+          1.5
+        ],
+        "G03": [
+          0.4,
+          1,
+          1.3
+        ],
+        "G12": [
+          0.4,
+          1,
+          1.5
+        ],
+        "G10": [
+          0.2,
+          0.8,
+          0.7
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Artık yeter",
+        "setup": "Karakter uzun süredir söylemediği itirazını sonunda dile getiriyor.",
+        "direction": "Kızgın üst yüzden belirgin ağız açılmasına geç; ses gerekmez."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E020",
+      "slug": "unease",
+      "title_tr": "Tedirginlik görünümü",
+      "parents": [
+        "fear"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G05",
+        "G09"
+      ],
+      "hypothesis_tr": "Kaş/göz açıklığı ve dudak tutma birleşimi; tek başına içsel durum saptanmaz.",
+      "temporal": "variable_hold",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.15,
+          0.5,
+          1
+        ],
+        "G03": [
+          0.1,
+          0.5,
+          1
+        ],
+        "G05": [
+          0.15,
+          0.5,
+          1.2
+        ],
+        "G09": [
+          0.15,
+          0.6,
+          0.8
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Kapıdaki ses",
+        "setup": "Bilmediğin bir odada kapının dışından bir ses geliyor.",
+        "direction": "Gözlerini hafif aç; dudaklarını kontrollü tut."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E021",
+      "slug": "worried_appearance",
+      "title_tr": "Endişeli ifade",
+      "parents": [
+        "fear",
+        "sad_face"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G05",
+        "G10"
+      ],
+      "hypothesis_tr": "İç kaş yükselmesi/yakınlaşması ve ağız gerilmesi; hüzünle ayrımı referans gerektirir.",
+      "temporal": "sustained",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.25,
+          0.7,
+          1.4
+        ],
+        "G03": [
+          0.2,
+          0.6,
+          1.2
+        ],
+        "G10": [
+          0.15,
+          0.6,
+          1
+        ],
+        "G05": [
+          0.15,
+          0.65,
+          1
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Geciken mesaj",
+        "setup": "Önemli bir haber bekliyorsun ve mesaj bir türlü gelmiyor.",
+        "direction": "Kaş içlerini hafif yükseltip yaklaştır; ağızda gerilim oluştur."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E022",
+      "slug": "fear",
+      "title_tr": "Korkulu ifade",
+      "parents": [
+        "fear"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G05",
+        "G10",
+        "G12"
+      ],
+      "hypothesis_tr": "Göz/kaş açılmasıyla yatay ağız gerilmesi; şaşkınlıkla ortak hareketler ayrıca değerlendirilir.",
+      "temporal": "onset_hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G02": [
+          0.3,
+          0.85,
+          1
+        ],
+        "G03": [
+          0.15,
+          0.65,
+          0.8
+        ],
+        "G05": [
+          0.4,
+          1,
+          1.5
+        ],
+        "G10": [
+          0.25,
+          0.8,
+          1.3
+        ],
+        "G12": [
+          0.15,
+          0.65,
+          0.8
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Beklenmeyen karşılaşma",
+        "setup": "Kurgu sahnesinde karakter, kaçındığı biriyle aniden karşılaşıyor.",
+        "direction": "Göz açılmasına yatay ağız gerilmesini ekle."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E023",
+      "slug": "intense_fear",
+      "title_tr": "Yoğun korku görünümü",
+      "parents": [
+        "fear"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G05",
+        "G10",
+        "G12"
+      ],
+      "hypothesis_tr": "Korku referansının güçlü ve süreli biçimi; daha fazla göz açıklığı tek başına yeterli değildir.",
+      "temporal": "rapid_onset_sustained",
+      "context_or_reference_required": false,
+      "targets": {
+        "G02": [
+          0.5,
+          1,
+          1
+        ],
+        "G05": [
+          0.65,
+          1,
+          1.5
+        ],
+        "G10": [
+          0.4,
+          1,
+          1.3
+        ],
+        "G12": [
+          0.35,
+          0.9,
+          1
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Geri çekilme",
+        "setup": "Karakter, sahnede beklemediği bir tehlikeyi fark etmiş gibi geri çekiliyor.",
+        "direction": "Korku görünümünü belirginleştir; başını kameraya dönük tut."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E024",
+      "slug": "mild_surprise",
+      "title_tr": "Hafif şaşkınlık",
+      "parents": [
+        "surprise"
+      ],
+      "geometry": [
+        "G02",
+        "G05",
+        "G12"
+      ],
+      "hypothesis_tr": "Kaş/göz açılması ve sınırlı çene açıklığı.",
+      "temporal": "brief_onset",
+      "context_or_reference_required": false,
+      "targets": {
+        "G02": [
+          0.15,
+          0.5,
+          1.3
+        ],
+        "G05": [
+          0.15,
+          0.5,
+          1.3
+        ],
+        "G12": [
+          0.1,
+          0.4,
+          1
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Adını duydun",
+        "setup": "Kalabalıkta biri adını beklenmedik bir anda söylüyor.",
+        "direction": "Küçük bir kaş, göz ve çene açılması yap."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E025",
+      "slug": "strong_surprise",
+      "title_tr": "Belirgin şaşkınlık",
+      "parents": [
+        "surprise"
+      ],
+      "geometry": [
+        "G02",
+        "G05",
+        "G12",
+        "G10"
+      ],
+      "hypothesis_tr": "Belirgin kaş/göz/çene açılması; esneme ve konuşma negatifleri gerekir.",
+      "temporal": "rapid_onset",
+      "context_or_reference_required": false,
+      "targets": {
+        "G02": [
+          0.45,
+          1,
+          1.3
+        ],
+        "G05": [
+          0.4,
+          1,
+          1.3
+        ],
+        "G12": [
+          0.4,
+          1,
+          1.5
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "İmkânsız haber",
+        "setup": "Karakter, doğru olmasına inanamadığı bir haber alıyor.",
+        "direction": "Kaşlarını, gözlerini ve ağzını birlikte daha belirgin aç."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E026",
+      "slug": "frozen_surprise",
+      "title_tr": "Şaşkın donakalma",
+      "parents": [
+        "surprise"
+      ],
+      "geometry": [
+        "G02",
+        "G05",
+        "G12"
+      ],
+      "hypothesis_tr": "Şaşkınlık örüntüsünün düşük hareketle korunması; sıradan sabit bakıştan ayrımı sınanır.",
+      "temporal": "onset_then_freeze",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.35,
+          0.85,
+          1.3
+        ],
+        "G05": [
+          0.35,
+          0.9,
+          1.3
+        ],
+        "G12": [
+          0.15,
+          0.6,
+          1
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Zaman durdu",
+        "setup": "Beklenmedik haberi duyunca birkaç saniye ne diyeceğini bilemiyorsun.",
+        "direction": "Şaşkınlığa geç ve yüz hareketini sabit tut."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E027",
+      "slug": "displeasure",
+      "title_tr": "Hoşnutsuz ifade",
+      "parents": [
+        "disgust",
+        "anger"
+      ],
+      "geometry": [
+        "G09",
+        "G13",
+        "G14",
+        "G16"
+      ],
+      "hypothesis_tr": "Dudak tutma/üst dudak ve hafif burun-üst dudak değişimi; bağlamla belirlenir.",
+      "temporal": "hold",
+      "context_or_reference_required": true,
+      "targets": {
+        "G09": [
+          0.15,
+          0.6,
+          1
+        ],
+        "G14": [
+          0.12,
+          0.5,
+          1.1
+        ],
+        "G13": [
+          0.1,
+          0.5,
+          0.35
+        ],
+        "G07": [
+          0,
+          0.2,
+          0.7
+        ]
+      },
+      "scenario": {
+        "title": "Beklediğin gibi değil",
+        "setup": "Özenle beklediğin bir şey özensizce sunuluyor.",
+        "direction": "Üst dudakta hafif hareket ve dudak tutma kullan."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E028",
+      "slug": "disgust",
+      "title_tr": "Tiksinme ifadesi",
+      "parents": [
+        "disgust"
+      ],
+      "geometry": [
+        "G13",
+        "G14",
+        "G04",
+        "G10"
+      ],
+      "hypothesis_tr": "Burun-üst dudak bölgesi değişimine üst dudak ve göz desteği; burun kırışıklığı doğrudan ölçülmez.",
+      "temporal": "hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G14": [
+          0.3,
+          0.85,
+          1.8
+        ],
+        "G13": [
+          0.25,
+          0.8,
+          0.5
+        ],
+        "G04": [
+          0.2,
+          0.7,
+          1
+        ],
+        "G10": [
+          0.1,
+          0.5,
+          0.8
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Ekşi tat",
+        "setup": "Hiçbir şey yemeden, beklenmedik ekşi bir tadı alan karakteri canlandır.",
+        "direction": "Üst dudak ve burun çevresindeki hareketi göz kısılmasıyla birleştir."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E029",
+      "slug": "strong_disgust",
+      "title_tr": "Yoğun tiksinme görünümü",
+      "parents": [
+        "disgust"
+      ],
+      "geometry": [
+        "G13",
+        "G14",
+        "G04",
+        "G12"
+      ],
+      "hypothesis_tr": "Tiksinme referansının daha belirgin biçimi; az gözlenebilir burun ölçümü tek başına karar vermez.",
+      "temporal": "onset_hold",
+      "context_or_reference_required": false,
+      "targets": {
+        "G14": [
+          0.55,
+          1,
+          1.8
+        ],
+        "G13": [
+          0.4,
+          1,
+          0.5
+        ],
+        "G04": [
+          0.35,
+          0.9,
+          1
+        ],
+        "G12": [
+          0.1,
+          0.6,
+          0.6
+        ],
+        "G07": [
+          0.0,
+          0.16,
+          1.0
+        ]
+      },
+      "scenario": {
+        "title": "Kötü koku",
+        "setup": "Kurgu sahnesinde karakter hoşlanmadığı bir kokuyu fark ediyor.",
+        "direction": "Tiksinme biçimini artır; tek başına ağzı açmakla yetinme."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E030",
+      "slug": "contemptuous_appearance",
+      "title_tr": "Küçümseyen ifade",
+      "parents": [
+        "disgust",
+        "smile"
+      ],
+      "geometry": [
+        "G16",
+        "G07",
+        "G09",
+        "G14"
+      ],
+      "hypothesis_tr": "Tek taraflı ağız/üst dudak hareketi; doğal yüz asimetrisi veya tek taraflı gülümseme ile aynı sayılmaz.",
+      "temporal": "asymmetric_hold",
+      "context_or_reference_required": true,
+      "targets": {
+        "G16": [
+          0.35,
+          0.9,
+          1.8
+        ],
+        "G07": [
+          0.12,
+          0.5,
+          1
+        ],
+        "G14": [
+          0.1,
+          0.5,
+          0.8
+        ],
+        "G12": [
+          0,
+          0.25,
+          0.7
+        ]
+      },
+      "scenario": {
+        "title": "Gösterişli iddia",
+        "setup": "Bir karakter, inandırıcı bulmadığı büyük bir iddiayı dinliyor.",
+        "direction": "Ağızda kontrollü, tek taraflı bir hareket dene."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E031",
+      "slug": "happy_surprise",
+      "title_tr": "Sevinçli şaşkınlık",
+      "parents": [
+        "smile",
+        "surprise"
+      ],
+      "geometry": [
+        "G07",
+        "G15",
+        "G02",
+        "G05",
+        "G12"
+      ],
+      "hypothesis_tr": "Şaşkınlık açılmasına gülümseme köşeleri/yanak katılımı.",
+      "temporal": "compound_onset",
+      "context_or_reference_required": false,
+      "targets": {
+        "G07": [
+          0.4,
+          0.9,
+          1.6
+        ],
+        "G02": [
+          0.3,
+          0.8,
+          1
+        ],
+        "G05": [
+          0.25,
+          0.8,
+          1
+        ],
+        "G12": [
+          0.2,
+          0.65,
+          1
+        ]
+      },
+      "scenario": {
+        "title": "Sürpriz kutlama",
+        "setup": "Kapıyı açınca arkadaşlarının senin için kutlama hazırladığını görüyorsun.",
+        "direction": "Şaşkınlık açılmasına gülümsemeyi ekle."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E032",
+      "slug": "fearful_surprise",
+      "title_tr": "Korkulu şaşkınlık",
+      "parents": [
+        "fear",
+        "surprise"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G05",
+        "G10",
+        "G12"
+      ],
+      "hypothesis_tr": "Şaşkınlık açılması ve korku referansındaki ağız/kaş gerilimi.",
+      "temporal": "compound_onset",
+      "context_or_reference_required": false,
+      "targets": {
+        "G02": [
+          0.3,
+          0.85,
+          1
+        ],
+        "G03": [
+          0.2,
+          0.6,
+          0.8
+        ],
+        "G05": [
+          0.4,
+          1,
+          1.3
+        ],
+        "G10": [
+          0.3,
+          0.8,
+          1.3
+        ],
+        "G12": [
+          0.3,
+          0.85,
+          1
+        ]
+      },
+      "scenario": {
+        "title": "Beklenmeyen gürültü",
+        "setup": "Sahnede beklenmedik bir ses duyulmuş gibi tepki veriyorsun.",
+        "direction": "Şaşkın göz ve çeneye yatay ağız gerilmesini ekle."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E033",
+      "slug": "angry_surprise",
+      "title_tr": "Öfkeli şaşkınlık",
+      "parents": [
+        "anger",
+        "surprise"
+      ],
+      "geometry": [
+        "G03",
+        "G05",
+        "G12",
+        "G09",
+        "G01"
+      ],
+      "hypothesis_tr": "Göz/çene açılmasıyla çatma veya ağız gerilimi; kaş yükselmesi ve alçalması aynı noktada zorunlu kılınmaz.",
+      "temporal": "compound_or_transition",
+      "context_or_reference_required": false,
+      "targets": {
+        "G03": [
+          0.35,
+          0.9,
+          1.5
+        ],
+        "G01": [
+          0.15,
+          0.6,
+          1
+        ],
+        "G05": [
+          0.3,
+          0.85,
+          1.2
+        ],
+        "G12": [
+          0.25,
+          0.8,
+          1.3
+        ]
+      },
+      "scenario": {
+        "title": "Şaşırtan haksızlık",
+        "setup": "Karakter, hem şaşırtan hem kızdıran bir karar duyuyor.",
+        "direction": "Göz ve çene açılsın; kaşların yakınlaşmasını koru."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E034",
+      "slug": "sad_surprise",
+      "title_tr": "Üzgün şaşkınlık",
+      "parents": [
+        "sad_face",
+        "surprise"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G05",
+        "G08",
+        "G12"
+      ],
+      "hypothesis_tr": "Şaşkınlık açılmasına üzgün kaş/ağız biçiminin eşlik etmesi.",
+      "temporal": "compound_or_transition",
+      "context_or_reference_required": false,
+      "targets": {
+        "G02": [
+          0.35,
+          0.9,
+          1.3
+        ],
+        "G03": [
+          0.15,
+          0.6,
+          0.7
+        ],
+        "G05": [
+          0.25,
+          0.75,
+          1
+        ],
+        "G08": [
+          0.2,
+          0.7,
+          1.2
+        ],
+        "G12": [
+          0.15,
+          0.6,
+          0.7
+        ]
+      },
+      "scenario": {
+        "title": "Son anda iptal",
+        "setup": "Çok beklediğin buluşmanın son anda iptal olduğunu öğreniyorsun.",
+        "direction": "Şaşkınlıktan üzgün kaş ve ağız biçimine geç."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E035",
+      "slug": "laughing_crying",
+      "title_tr": "Gülerken ağlama görünümü",
+      "parents": [
+        "smile",
+        "crying_face"
+      ],
+      "geometry": [
+        "G07",
+        "G02",
+        "G03",
+        "G04",
+        "G06",
+        "G12"
+      ],
+      "hypothesis_tr": "Yükselen ağız köşelerine ağlama referansındaki üst yüz ve zaman örüntüsü; aynı köşeye eşzamanlı zıt net hareket şartı konmaz.",
+      "temporal": "compound_or_alternating",
+      "context_or_reference_required": true,
+      "targets": {
+        "G07": [
+          0.3,
+          0.8,
+          1.5
+        ],
+        "G02": [
+          0.3,
+          0.85,
+          1.3
+        ],
+        "G03": [
+          0.2,
+          0.65,
+          1.1
+        ],
+        "G04": [
+          0.2,
+          0.75,
+          1
+        ],
+        "G12": [
+          0.12,
+          0.65,
+          0.6
+        ]
+      },
+      "scenario": {
+        "title": "Güzel bir veda",
+        "setup": "Karakter, duygulandıran ama mutlu eden bir vedayı oynuyor.",
+        "direction": "Gülümseyen ağızla ağlamaklı üst yüzü bir araya getir."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E036",
+      "slug": "smiling_anger",
+      "title_tr": "Gülümsemeyle örtülen öfke",
+      "parents": [
+        "smile",
+        "anger"
+      ],
+      "geometry": [
+        "G07",
+        "G01",
+        "G03",
+        "G04",
+        "G16"
+      ],
+      "hypothesis_tr": "Gülümseyen ağız ile çatık/gergin üst yüz; örtme niyeti referans veya sahneyle tanımlanır.",
+      "temporal": "compound_hold",
+      "context_or_reference_required": true,
+      "targets": {
+        "G07": [
+          0.25,
+          0.7,
+          1.6
+        ],
+        "G01": [
+          0.3,
+          0.8,
+          1.4
+        ],
+        "G03": [
+          0.25,
+          0.8,
+          1.3
+        ],
+        "G04": [
+          0.15,
+          0.6,
+          0.7
+        ]
+      },
+      "scenario": {
+        "title": "Nazik cevap",
+        "setup": "Karakter kızgın olduğu birine nazikçe gülümseyerek karşılık veriyor.",
+        "direction": "Ağız köşelerini kaldırırken kaş çatmayı koru."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E037",
+      "slug": "pained_smile",
+      "title_tr": "Acı tebessüm",
+      "parents": [
+        "smile",
+        "sad_face"
+      ],
+      "geometry": [
+        "G07",
+        "G02",
+        "G03",
+        "G09",
+        "G16"
+      ],
+      "hypothesis_tr": "Gülümseme ve üzgün üst yüz birleşimi; buruk gülümsemeden ayrım için bağlam/referans gerekir.",
+      "temporal": "slow_compound",
+      "context_or_reference_required": true,
+      "ambiguity_group": "sad_smile",
+      "targets": {
+        "G07": [
+          0.15,
+          0.5,
+          1.5
+        ],
+        "G02": [
+          0.25,
+          0.7,
+          1.3
+        ],
+        "G03": [
+          0.15,
+          0.6,
+          1
+        ],
+        "G09": [
+          0.15,
+          0.6,
+          0.8
+        ]
+      },
+      "scenario": {
+        "title": "İyiymiş gibi",
+        "setup": "Karakter, canını sıkan bir habere küçük bir tebessümle karşılık veriyor.",
+        "direction": "Küçük gülümsemeyi üzgün üst yüzle birleştir; kendi referansını alabilirsin."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E038",
+      "slug": "bittersweet_smile",
+      "title_tr": "Buruk gülümseme",
+      "parents": [
+        "smile",
+        "sad_face"
+      ],
+      "geometry": [
+        "G07",
+        "G02",
+        "G03",
+        "G09",
+        "G16"
+      ],
+      "hypothesis_tr": "Hafif gülümseme ve üzgün üst yüz birleşimi; acı tebessümle benzeyen geometri zorla ayrılmaz.",
+      "temporal": "slow_compound",
+      "context_or_reference_required": true,
+      "ambiguity_group": "sad_smile",
+      "targets": {
+        "G07": [
+          0.15,
+          0.5,
+          1.5
+        ],
+        "G02": [
+          0.25,
+          0.7,
+          1.3
+        ],
+        "G03": [
+          0.15,
+          0.6,
+          1
+        ],
+        "G09": [
+          0.15,
+          0.6,
+          0.8
+        ]
+      },
+      "scenario": {
+        "title": "Eski fotoğraf",
+        "setup": "Karakter güzel ama geride kalmış bir anının fotoğrafına bakıyor.",
+        "direction": "Hafif gülümseme ve üzgün üst yüzü birlikte koru."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E039",
+      "slug": "surprised_crying",
+      "title_tr": "Şaşkın ağlama görünümü",
+      "parents": [
+        "crying_face",
+        "surprise"
+      ],
+      "geometry": [
+        "G02",
+        "G03",
+        "G05",
+        "G06",
+        "G12",
+        "G13"
+      ],
+      "hypothesis_tr": "Ağlamaklı kaş/göz referansı ve şaşkınlık açılması; burun-yanak değişimi yalnızca destekleyici adaydır.",
+      "temporal": "compound_or_transition",
+      "context_or_reference_required": true,
+      "targets": {
+        "G02": [
+          0.35,
+          0.85,
+          1.3
+        ],
+        "G03": [
+          0.25,
+          0.7,
+          1.1
+        ],
+        "G05": [
+          0.25,
+          0.8,
+          1.3
+        ],
+        "G12": [
+          0.2,
+          0.75,
+          1.2
+        ],
+        "G13": [
+          0.1,
+          0.6,
+          0.3
+        ]
+      },
+      "scenario": {
+        "title": "Duygulandıran sürpriz",
+        "setup": "Karakter, beklemediği duygulu bir jest karşısında ne yapacağını bilemiyor.",
+        "direction": "Ağlamaklı kaş biçimine göz ve ağız açılmasını ekle."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    },
+    {
+      "id": "E040",
+      "slug": "angry_crying",
+      "title_tr": "Öfkeli ağlama görünümü",
+      "parents": [
+        "anger",
+        "crying_face"
+      ],
+      "geometry": [
+        "G01",
+        "G03",
+        "G04",
+        "G06",
+        "G09",
+        "G12"
+      ],
+      "hypothesis_tr": "Öfke gerilimiyle ağlama referansındaki göz/ağız zaman örüntüsü; her alt hareket aynı anda zorunlu değildir.",
+      "temporal": "compound_or_alternating",
+      "context_or_reference_required": true,
+      "targets": {
+        "G01": [
+          0.2,
+          0.65,
+          1.2
+        ],
+        "G03": [
+          0.35,
+          0.9,
+          1.5
+        ],
+        "G04": [
+          0.25,
+          0.8,
+          1
+        ],
+        "G09": [
+          0.2,
+          0.7,
+          0.9
+        ],
+        "G12": [
+          0.2,
+          0.7,
+          0.8
+        ]
+      },
+      "scenario": {
+        "title": "Hem kırgın hem öfkeli",
+        "setup": "Karakter, kırıldığı birine itiraz ederken duygulanıyor.",
+        "direction": "Kaş yakınlaşması ve göz gerilimini ağlama biçimiyle birleştir."
+      },
+      "phases": [
+        [
+          "Hazırlan",
+          2.0
+        ],
+        [
+          "İfadeye geç",
+          3.0
+        ],
+        [
+          "Koru",
+          3.0
+        ],
+        [
+          "Gevşe",
+          2.0
+        ]
+      ],
+      "status": "experimental_movement_recipe_not_expert_validated"
+    }
+  ],
+  "semantics": "Acting target movement similarity; not verified internal emotion or overall acting quality."
+}

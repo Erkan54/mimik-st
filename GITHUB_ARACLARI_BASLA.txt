@@ -1,0 +1,50 @@
+GITHUB ARAÇLARI — MİMİK STUDIO
+
+Bu bilgisayarda kurulum ve entegrasyon tamamlandı. Mimik_Studio_Baslat.cmd veya masaüstündeki Mimik Studio kısayolunu aç.
+
+ÖNERİLEN MODEL
+Ayarlar > Kamera ve model > Önerilen seçeneği, %75 yerel V3 + %25 EmotiEffLib B2 birleşimini kullanır.
+Aynı fotoğraf testinde ağırlıklı doğruluk %69,90 → %71,68; Macro-F1 0,6560 → 0,6701 oldu.
+Bu oran gerçek kamera başarısı değildir. Hazır modellerin önceki eğitim görselleriyle bizim web kaynakları arasında örtüşme tamamen dışlanamadı.
+Hazır modellerde ağlama sınıfı yoktur. Ağlama olasılığı kendi CNN'imizden korunur; küçümseme ağlama olarak eşlenmez.
+40 senaryo ve geometrik kural değerlendirmesi aynı şekilde çalışır.
+
+MODEL DENEME
+Ayarlar'dan yerel V3, EmotiEffLib B0/B2, DeepFace veya geometrik V2'yi de seçebilirsin.
+Değişiklikten sonra kamerayı kapatıp yeniden aç. Model karşılaştırması tablosu doğrulama ve test F1 değerlerini gösterir.
+
+REFERANS FOTOĞRAFI / 20 AU
+Çalışma alanı > Referans AU > Referans fotoğrafı seç.
+Tek yüz içeren bir JPEG/PNG seç. Py-Feat ayrı işlemde yüz hareketlerini inceler; sonuç yaklaşık birkaç saniye içinde görünür.
+Bu değerler hareketin varlık olasılıklarıdır; oyunculuk notu veya doğrudan FACS şiddeti değildir.
+Fotoğraf analiz servisine yüklenmez, fotoğrafın kopyası oluşturulmaz. Dosya kimliği ve sayısal sonuç reports/studio_references/ içinde tutulur.
+Bu işlem canlı geometrik hedefini otomatik değiştirmez. Kendi canlı referansın için Nötr ayarı ve Kendi referansımı al düğmelerini kullan.
+
+ETİKET İNCELEMESİ
+Ayarlar > Veri ve referans incelemesi altında iki liste açılabilir:
+1. Cleanlab: doğrulama verisinde 1.832 insan inceleme adayı.
+2. FER+: eğitimle eşleşen 22.079 kayıtta oylar; en az %60 çoğunlukla 4.701 mevcut etiketten farklı öneri.
+Bu öneriler hata kanıtı değildir. Mevcut eğitim/test etiketleri otomatik değiştirilmedi.
+FER+ yeni fotoğraflar sağlamaz. Ağlama veri eksikliğini çözmek için yine çeşitli, doğru etiketli yeni görseller gerekir.
+
+YENİ BİLGİSAYARA KURULUM
+Önce Mimik_Studio_Kur.cmd, sonra GitHub_Araclarini_Kur.cmd çalıştırılır.
+Kamera modeli hazır ONNX dosyalarıyla yerelde çalışır. Py-Feat ilk referans analizinde kendi model ağırlıklarını indirebilir.
+Araç ortamları .venv-github ve .venv-github-au içindedir; kamera ortamından ayrıdır.
+models/Mimik_Studio_GitHub_Paketi.zip güncel uygulama, hazır ifade modelleri, kod, kaynak/lisans kayıtları ve raporları içerir.
+Önceki models/Mimik_Studio_Paketi.zip yerel V3 sürümünün yedeği olarak korunmuştur.
+Kod lisansları ve model/veri koşulları ayrıdır; bu kurulum tüm bileşenler için ticari dağıtım izni olarak sunulmaz.
+
+RAPORLAR VE TEKRAR KONTROL
+reports/github_integrations/GITHUB_ARACLARI_RAPORU.txt
+reports/github_integrations/evaluation_report.json
+reports/github_integrations/data_quality_report.json
+reports/github_integrations/model_comparison.png
+
+.venv-github\Scripts\python.exe verify_github_library_apis.py
+.venv-pixels\Scripts\python.exe verify_github_studio.py
+.venv-pixels\Scripts\python.exe verify_studio.py --replay
+.venv-pixels\Scripts\python.exe -m unittest discover -s tests -v
+
+Veri hazırlama ve inceleme komutları özgün yerel veri klasörlerini ister. Fotoğraf/video arşivleri ve sanal ortamlar ZIP'e eklenmez; etiket önerileri ve kaynak kayıtları eklenir.
+benchmark_github_models.py seçimi dondurdu; yeniden çalıştırarak aynı seçimin üstüne yazılması engellenir.

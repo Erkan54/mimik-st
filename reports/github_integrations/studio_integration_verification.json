@@ -1,0 +1,16 @@
+{
+  "runtime_parity_passed": true,
+  "validation_samples": 12,
+  "maximum_probability_difference": 0.0004892090266989113,
+  "model_label": "Yerel CNN %75 + EmotiEffLib B2 %25",
+  "provider": "CUDAExecutionProvider",
+  "median_model_ms": 9.72,
+  "p95_model_ms": 11.07,
+  "latency_scope": "One cropped face including both CNNs, external ONNX, preprocessing and output transfer; excludes camera, tracking, UI.",
+  "selection_sha256": "6da37e3deea8e2b14ce2b23f13105a66f66614a32b3f26f8a23907991779e619",
+  "au_ui_subprocess_exit_code": 0,
+  "au_ui_rows": 20,
+  "au_ui_passed": true,
+  "comparison_ui_rows": 5,
+  "model_choices": 7
+}

@@ -1,0 +1,85 @@
+MİMİK STUDIO — 30 KASIM 2026
+
+GÜNCEL GITHUB ENTEGRASYONU
+Önerilen model artık %75 yerel V3 + %25 EmotiEffLib B2 birleşimidir. Ağırlıklı fotoğraf test doğruluğu %71,68'dir.
+DeepFace, EmotiEffLib, Cleanlab ve Py-Feat kuruldu ve kullanıldı; FER+ eğitim etiketi önerileri hazırlandı.
+Ayarlar'da model seçimi/karşılaştırması; Referans AU sekmesinde fotoğraftan 20 yüz hareketi analizi vardır.
+GITHUB_ARACLARI_BASLA.txt güncel kullanım ve sonuçları açıklar. Aşağıdaki V3 sayıları yerel baz modelin sonuçlarıdır.
+
+BAŞLAT
+Bu bilgisayarda kurulum ve GPU eğitimi tamamlandı.
+Mimik_Studio_Baslat.cmd dosyasını çift tıkla. Önceki kamera uygulamalarını kapalı tut.
+Yeni bir bilgisayarda Python 3.10 x64 kurulu olmalı; bir kez Mimik_Studio_Kur.cmd çalıştırılır.
+NVIDIA GPU varsa CUDA modeli, yoksa CPU kullanılır. Kurulum internet ister; hazır modelin kamera çalışması yereldir.
+
+İLK PROVA
+1. Kamerayı aç. Kamera başka bir aygıttaysa Ayarlar'dan kamera 1/2 seçip yeniden aç.
+2. Kamera göz hizasında, yüzün tamamen kadrajda ve ışık yüzüne dönük olsun.
+3. Yüzünü gevşetip Nötr ayarı düğmesine veya C'ye bas. Üç saniye nötr kal.
+4. Sağdaki listeden ya da 40 ifade / senaryo sayfasından bir sahne seç.
+5. Kısa durumu oku. Sahneyi başlat: 2 sn hazırlan → 3 sn ifadeye geç → 3 sn koru → 2 sn gevşe.
+6. Koç sekmesindeki hareket önerisini izle. Kurallar sekmesi, eksik/fazla hareketin hedef aralığını gösterir.
+7. Oturum sonuçları sayfasında ortalama/en yüksek uyumu ve koruma süresini gör. İstersen CSV olarak kaydet.
+
+ÖRNEK SAHNELER
+Hafif kızgınlık: Sıra sana gelmişken biri önüne geçiyor. Kaş içlerini indirip yaklaştır.
+Bastırılmış öfke: Bir haksızlığa uğruyorsun ama sakin görünmeye çalışıyorsun. Kaş ve dudak gerilimini birlikte çalış.
+Sevinçli şaşkınlık: Beklemediğin bir kutlamayla karşılaşıyorsun. Göz açma, kaş kaldırma ve gülümsemeyi birleştir.
+Ağlamayı tutma: Bir vedada sesini sabit tutmaya çalışıyorsun. Senaryodaki küçük yüz hareketleriyle çalış.
+Gülümsemeyle örtülen öfke: Sana kırıcı bir söz söyleniyor; nezaketini korumaya çalışıyorsun.
+Toplam 40 profil, ayrı senaryo ve hedef hareket tarifiyle uygulamada bulunur.
+
+GÖSTERGELER
+Üstte: 40 tarif arasından deneysel ifade adayı ve yakın aday.
+Koç: seçtiğin hedefin yüz hareketlerine uyum; bu, yüzde oyunculuk doğruluğu değildir.
+Kurallar: kaş/göz/dudak/yanak hareketi, mevcut ölçüm ve hedef aralığı.
+Temel model: görüntüden öğrenilmiş 8 kaba sınıfın olasılıkları. Bu yüzdeler egzersiz puanından ayrıdır.
+40 senaryo kartı: kamera ve nötr ayarı hazırken her profil için canlı hareket uyumu.
+Koruma: yalnızca Koru aşamasında uyum en az 70/100 olduğunda ilerler.
+Kahkaha ve hıçkırıklı görünüm egzersizleri tekrarlı ağız hareketi de ister; sabit ağız açma yeterli değildir.
+Yüz kaybolduğunda puan temizlenir ve süre duraklar.
+
+KİŞİSEL REFERANS
+Varsayılan hedefler başlangıç için deneysel hareket tarifleridir.
+İstersen bir eğitmenin gösterdiği hareketi kendi yüzünde yapıp Kendi referansımı al'a bas; iki saniye koru.
+Bu, model eğitimi değildir; o profilin hareket hedefini bu oturum için değiştirir.
+Yeni nötr ayarı veya kamerayı kapatma, kişisel referansları siler. Bir yüz fotoğrafı/video dosyası saklanmaz.
+Ayarlar'daki hassasiyet sürgüsü ölçüm ölçeğini değiştirir. Referans alırken aynı hassasiyeti koru.
+
+NOKTALAR VE KISA YOLLAR
+Noktalar listesi: Kapalı / Az (11) / Konturlar / 478 / Noktalar + ağ.
+N ile görünüm yoğunluğunu değiştirebilirsin. Görünen noktaları azaltmak modelin ölçtüğü noktaları azaltmaz.
+C: nötr ayarı. Boşluk: seçili sahneyi başlat.
+
+VERİ VE MODEL
+74.694 kullanılabilir görüntü ayrıldı: 55.539 eğitim / 9.049 doğrulama / 10.106 test.
+Yeni FER CSV, telefon fotoğrafları ve önceki kaynaklar birlikte kullanıldı; tekrarlar ve geçersiz kayıtlar raporlandı.
+Seçim: %75 ResNet18 + %25 MobileNet V3 Small; yalnızca doğrulama sonuçlarına göre.
+Tam testte ağırlıklı doğruluk %69,89; ağırlıklı Macro-F1 0,6547.
+Önceki modelle aynı 1.001 örnekte Macro-F1: 0,3990 → 0,5362.
+Kişi bağımsız gerçek kamera başarısı henüz ölçülmedi. Ağlama sınıfında yalnızca 12 test örneği var.
+40 ayrıntılı profil eğitmenlerce doğrulanmış 40 duygu sınıfı değildir; hareket egzersizi olarak kullan.
+
+DOSYALAR
+reports/pixel_v3/egitim_sonucu.txt: eğitim, veri tercihleri, sınıf sonuçları ve ölçüm sınırları.
+reports/pixel_v3/evaluation_report.json: sayısal test raporu.
+reports/pixel_v3/confusion_matrix.png: sınıfların karışması.
+reports/pixel_v3/validation_curves.png: iki modelin doğrulama eğrileri.
+reports/studio/arayuz_onizleme.png: arayüzün gerçek ekran görüntüsü.
+models/pixel_v3/expression_pixels.ts: hazır kamera modeli; yeniden eğitim gerekmez.
+rules/studio_profiles_v1.json: 40 profilin hareket hedefleri ve senaryoları.
+models/Mimik_Studio_Paketi.zip: ham veri ve sanal ortam olmadan uygulama/model/kod/rapor yedeği.
+
+KONTROL KOMUTLARI (PROJE KLASÖRÜNDE)
+.venv-pixels\Scripts\python.exe -m unittest discover -s tests -v
+.venv-pixels\Scripts\python.exe verify_pixel_v3.py
+.venv-pixels\Scripts\python.exe verify_studio.py --replay
+.venv-pixels\Scripts\python.exe verify_studio.py --camera
+Replay ve veri bütünlüğü komutları orijinal veri klasörlerini ister; taşınabilir uygulama paketinde bu ham veriler yoktur.
+Fiziksel kamera kontrolü 30 kare alır; kareleri kaydetmez. Tanıma başarısı testi değildir.
+requirements-studio.lock.txt bu bilgisayarda sınanan tam bağımlılık sürümlerini kaydeder.
+
+EĞİTİMİN TEKRARI
+unpack_pixel_v3.py, prepare_pixel_v3.py, train_pixel_v3.py sırasıyla kullanıldı.
+Mevcut eğitim donduruldu. Yeni deney ayrı çıktı/veri klasörü kullanmalı; hazır seçimin üstüne eğitim engellenir.
+Eski V1 ve V2 modelleri korunmuştur. Eski başlatma dosyaları önceki uygulamaları açmayı sürdürür.

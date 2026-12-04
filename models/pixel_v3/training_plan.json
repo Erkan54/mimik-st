@@ -1,0 +1,40 @@
+{
+  "architectures": [
+    "resnet18",
+    "mobilenet_v3_small"
+  ],
+  "pretraining": "official torchvision ImageNet weights",
+  "seed": 42,
+  "epochs": 24,
+  "patience": 6,
+  "batch_size": 192,
+  "input": "uint8 [N,1,128,128]; internally resized 112, repeated RGB, ImageNet normalization",
+  "augmentation": "training-only flip, +/-10 degree affine, scale/translation and brightness",
+  "class_weighting": "sqrt inverse mass capped 8; same factors in weighted sampler and CE loss",
+  "label_smoothing": 0.03,
+  "ensemble_weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "temperature_candidates": [
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "selection": "0.7 full validation weighted Macro-F1 + 0.3 common eligible camera-like validation Macro-F1; no test selection",
+  "feature_manifest_sha256": "a0857ab715f688559facc9b76032e986416e494e5bbcfd7363b9f7325af86883",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.7.1+cu126",
+  "common_validation_samples": 967,
+  "test_used_for_selection": false,
+  "source_sha256": {
+    "train_pixel_v3.py": "f75b95dd69514d5a0e8c7f5013297f39f8269edba11a272afd9b755b23e1ea34",
+    "pixel_models.py": "670c7546a97f4f3561647302e26ce3aad6ae9f8d4598b6004f90afc47547612c",
+    "prepare_pixel_v3.py": "8884f0f353b096ddf98ae0c539da852d4a2e8037eb6d7b2bfe190b15ae84456f"
+  }
+}

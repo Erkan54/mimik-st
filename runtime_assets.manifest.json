@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "mix": {
+    "local_v3": 0.75,
+    "emotieff_b2": 0.25
+  },
+  "assets": {
+    "models/pixel_v3/expression_pixels.ts": {
+      "sha256": "e53b031f16d5882dcd6176a636486b93fffab834a7170ac2dcf9b6a52f255f6c",
+      "bytes": 51416833
+    },
+    "models/basic_v2_extended/classifier.joblib": {
+      "sha256": "3c6b2601bd9cee77339c4fb9bb5beb2ef9ac7d1bdbcb2116077a77faba623a3b",
+      "bytes": 95304249
+    },
+    "models/basic_v2_extended/forest_arrays.npz": {
+      "sha256": "e5cf0535dc23bc7b9dc1310bb5ab1da5c08f547bbbea01ff9572f7be8b987a0a",
+      "bytes": 11837213
+    },
+    "models/github/enet_b0_8_best_vgaf.onnx": {
+      "sha256": "fa07e841fd06c7a67ee651ea4e6e4a3a2bb5695f47b37a7da50492526f59c898",
+      "bytes": 16039595
+    },
+    "models/github/enet_b2_7.onnx": {
+      "sha256": "7863032d8c0c0bc259aa0dd7b8ebf6b607af454e7a0ea82be2b37767914ecd0f",
+      "bytes": 30774088
+    },
+    "models/github/deepface_emotion.onnx": {
+      "sha256": "2131942f16003c515f6b1fb09827f9eef111048f033bcc477fbb71f0d446f2a9",
+      "bytes": 5947004
+    },
+    "mimik_kamera/models/face_landmarker.task": {
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "bytes": 3758596
+    },
+    "mimik_kamera/assets/Roboto.ttf": {
+      "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+      "bytes": 488584
+    }
+  },
+  "distribution": "Binary files are a separate local runtime package, not public source files. Import your authorized runtime package; upstream model/data rights are separate."
+}
